@@ -1,0 +1,343 @@
+{
+  "unit": "meter",
+  "up_axis": "Z (Blender)",
+  "room": [
+    5.5,
+    4.5,
+    3.0
+  ],
+  "note": "每个 GLB 已是真实尺寸、原点在底面中心；按 position 摆放即可复现整体场景。rotation_z_deg 为绕 Z 轴旋转角度。",
+  "instances": [
+    {
+      "key": "2",
+      "file": "02_工业排风扇.glb",
+      "part": "Prop_2_0",
+      "position": [
+        -1.88,
+        1.978,
+        1.729
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.1,
+        0.444,
+        1.101
+      ],
+      "position_gltf": [
+        -1.88,
+        1.729,
+        -1.978
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "3",
+      "file": "03_长条荧光灯管吊灯.glb",
+      "part": "Prop_3_1",
+      "position": [
+        -0.55,
+        0.42,
+        2.733
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.7,
+        0.216,
+        0.237
+      ],
+      "position_gltf": [
+        -0.55,
+        2.733,
+        -0.42
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "4",
+      "file": "04_锥罩工业吊灯.glb",
+      "part": "Prop_4_2",
+      "position": [
+        0.05,
+        0.15,
+        2.185
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        0.5,
+        0.5,
+        0.775
+      ],
+      "position_gltf": [
+        0.05,
+        2.185,
+        -0.15
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "4",
+      "file": "04_锥罩工业吊灯.glb",
+      "part": "Prop_4_3",
+      "position": [
+        1.32,
+        0.15,
+        2.232
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        0.47,
+        0.47,
+        0.728
+      ],
+      "position_gltf": [
+        1.32,
+        2.232,
+        -0.15
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "5",
+      "file": "05_红色玻璃门冷藏柜.glb",
+      "part": "Prop_5_4",
+      "position": [
+        -2.05,
+        -0.3,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.202,
+        0.902,
+        1.95
+      ],
+      "position_gltf": [
+        -2.05,
+        0.0,
+        0.3
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "6",
+      "file": "06_果蔬陈列台.glb",
+      "part": "Prop_6_5",
+      "position": [
+        -0.35,
+        -0.25,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.65,
+        0.836,
+        1.206
+      ],
+      "position_gltf": [
+        -0.35,
+        0.0,
+        0.25
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "7",
+      "file": "07_工业金属货架.glb",
+      "part": "Prop_7_6",
+      "position": [
+        1.72,
+        0.55,
+        0.0
+      ],
+      "rotation_z_deg": 90,
+      "size": [
+        1.75,
+        0.69,
+        1.838
+      ],
+      "position_gltf": [
+        1.72,
+        0.0,
+        -0.55
+      ],
+      "rotation_y_deg": 90
+    },
+    {
+      "key": "8",
+      "file": "08_木质果蔬箱堆.glb",
+      "part": "Prop_8_7",
+      "position": [
+        2.02,
+        -1.25,
+        0.0
+      ],
+      "rotation_z_deg": 6,
+      "size": [
+        0.967,
+        0.875,
+        0.95
+      ],
+      "position_gltf": [
+        2.02,
+        0.0,
+        1.25
+      ],
+      "rotation_y_deg": 6
+    },
+    {
+      "key": "9",
+      "file": "09_墙面木隔板置物架.glb",
+      "part": "Prop_9_8",
+      "position": [
+        -0.75,
+        2.064,
+        1.449
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.1,
+        0.271,
+        0.861
+      ],
+      "position_gltf": [
+        -0.75,
+        1.449,
+        -2.064
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "10",
+      "file": "10_壁挂电气控制箱.glb",
+      "part": "Prop_10_9",
+      "position": [
+        2.28,
+        2.022,
+        1.72
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        0.436,
+        0.355,
+        0.72
+      ],
+      "position_gltf": [
+        2.28,
+        1.72,
+        -2.022
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "11",
+      "file": "11_工业钢管栏杆.glb",
+      "part": "Prop_11_10",
+      "position": [
+        -2.1,
+        -1.92,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.424,
+        0.216,
+        1.05
+      ],
+      "position_gltf": [
+        -2.1,
+        0.0,
+        1.92
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "11",
+      "file": "11_工业钢管栏杆.glb",
+      "part": "Prop_11_11",
+      "position": [
+        -0.7,
+        -1.92,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.424,
+        0.216,
+        1.05
+      ],
+      "position_gltf": [
+        -0.7,
+        0.0,
+        1.92
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "11",
+      "file": "11_工业钢管栏杆.glb",
+      "part": "Prop_11_12",
+      "position": [
+        0.7,
+        -1.92,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.424,
+        0.216,
+        1.05
+      ],
+      "position_gltf": [
+        0.7,
+        0.0,
+        1.92
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "11",
+      "file": "11_工业钢管栏杆.glb",
+      "part": "Prop_11_13",
+      "position": [
+        2.1,
+        -1.92,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        1.424,
+        0.216,
+        1.05
+      ],
+      "position_gltf": [
+        2.1,
+        0.0,
+        1.92
+      ],
+      "rotation_y_deg": 0
+    },
+    {
+      "key": "12",
+      "file": "12_陶盆绿植.glb",
+      "part": "Prop_12_14",
+      "position": [
+        -2.32,
+        -1.35,
+        0.0
+      ],
+      "rotation_z_deg": 0,
+      "size": [
+        0.67,
+        0.662,
+        0.95
+      ],
+      "position_gltf": [
+        -2.32,
+        0.0,
+        1.35
+      ],
+      "rotation_y_deg": 0
+    }
+  ],
+  "axis_note": "position 为 Blender 坐标（Z 轴向上）；position_gltf 为 glTF/引擎通用坐标（Y 轴向上）= (x, z, -y)。rotation_z_deg 与 rotation_y_deg 数值相同，分别对应两套坐标系的旋转轴。"
+}

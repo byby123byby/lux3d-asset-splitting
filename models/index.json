@@ -1,0 +1,508 @@
+{
+  "generator": "Lux3D OpenAPI (cn region, G1-Turbo)",
+  "unit": "meter",
+  "up_axis": "Y (glTF)",
+  "origin": "底面中心",
+  "total_assets": 47,
+  "total_size_mb": 641.6,
+  "scenes": [
+    {
+      "scene": "微恐废弃房间",
+      "source": "horror-scene",
+      "note": "微恐游戏环境资产。GLB 为 Lux3D 原始输出（未做底面居中归一化），单位米。",
+      "assets": [
+        {
+          "key": "1",
+          "cn": "破旧房间外壳",
+          "en": "Abandoned Room Shell",
+          "file": "01_破旧房间外壳.glb",
+          "size_mb": 15.0,
+          "tris": 197967,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "2",
+          "cn": "锈蚀铁皮储物柜",
+          "en": "Rusty Metal Locker",
+          "file": "02_锈蚀铁皮储物柜.glb",
+          "size_mb": 12.8,
+          "tris": 142735,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "3",
+          "cn": "老旧木门",
+          "en": "Old Wooden Door",
+          "file": "03_老旧木门.glb",
+          "size_mb": 11.1,
+          "tris": 117854,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "4",
+          "cn": "破损木摇椅",
+          "en": "Broken Rocking Chair",
+          "file": "04_破损木摇椅.glb",
+          "size_mb": 13.3,
+          "tris": 127798,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "5",
+          "cn": "悬挂裸灯泡",
+          "en": "Hanging Light Bulb",
+          "file": "05_悬挂裸灯泡.glb",
+          "size_mb": 12.6,
+          "tris": 57284,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "6",
+          "cn": "老式CRT电视",
+          "en": "Retro CRT TV",
+          "file": "06_老式CRT电视.glb",
+          "size_mb": 14.5,
+          "tris": 112159,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "7",
+          "cn": "诡异瓷娃娃",
+          "en": "Creepy Porcelain Doll",
+          "file": "07_诡异瓷娃娃.glb",
+          "size_mb": 16.1,
+          "tris": 142970,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "8",
+          "cn": "破旧木箱",
+          "en": "Old Wooden Crate",
+          "file": "08_破旧木箱.glb",
+          "size_mb": 9.7,
+          "tris": 79719,
+          "meshes": 1,
+          "textures": 2
+        }
+      ]
+    },
+    {
+      "scene": "蒸汽朋克车间",
+      "source": "steam-workshop",
+      "note": "蒸汽朋克工业车间。GLB 已归一化：单位米、原点在底面中心、真实尺寸，可直接按 layout.json 摆放。",
+      "assets": [
+        {
+          "key": "1",
+          "cn": "车间房间外壳",
+          "en": "Workshop Room Shell",
+          "file": "01_车间房间外壳.glb",
+          "size_mb": 13.8,
+          "tris": 194217,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "2",
+          "cn": "重型工业压缩机",
+          "en": "Heavy Compressor Unit",
+          "file": "02_重型工业压缩机.glb",
+          "size_mb": 18.9,
+          "tris": 175977,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "3",
+          "cn": "工业木质工作台",
+          "en": "Industrial Workbench",
+          "file": "03_工业木质工作台.glb",
+          "size_mb": 14.7,
+          "tris": 148563,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "4",
+          "cn": "墙面挂具组",
+          "en": "Wall Tool Set",
+          "file": "04_墙面挂具组.glb",
+          "size_mb": 14.9,
+          "tris": 146748,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "5",
+          "cn": "锥罩工业吊灯",
+          "en": "Pendant Lamp",
+          "file": "05_锥罩工业吊灯.glb",
+          "size_mb": 11.1,
+          "tris": 58301,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "6",
+          "cn": "圆木工凳",
+          "en": "Round Wooden Stool",
+          "file": "06_圆木工凳.glb",
+          "size_mb": 11.8,
+          "tris": 79797,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "7",
+          "cn": "红色铆钉钢门",
+          "en": "Riveted Red Steel Door",
+          "file": "07_红色铆钉钢门.glb",
+          "size_mb": 12.7,
+          "tris": 119417,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "8",
+          "cn": "笼式壁灯",
+          "en": "Caged Wall Lantern",
+          "file": "08_笼式壁灯.glb",
+          "size_mb": 14.2,
+          "tris": 78286,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "9",
+          "cn": "工业钢丝网栏杆",
+          "en": "Mesh Railing",
+          "file": "09_工业钢丝网栏杆.glb",
+          "size_mb": 13.2,
+          "tris": 113499,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "10",
+          "cn": "工业电气控制箱",
+          "en": "Electrical Control Box",
+          "file": "10_工业电气控制箱.glb",
+          "size_mb": 13.7,
+          "tris": 79779,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "11",
+          "cn": "陶盆绿植",
+          "en": "Potted Plant",
+          "file": "11_陶盆绿植.glb",
+          "size_mb": 11.9,
+          "tris": 76735,
+          "meshes": 1,
+          "textures": 2
+        }
+      ]
+    },
+    {
+      "scene": "蒸汽朋克果蔬店",
+      "source": "market-scene",
+      "note": "蒸汽朋克果蔬杂货店。GLB 已归一化：单位米、原点在底面中心、真实尺寸，可直接按 layout.json 摆放。",
+      "assets": [
+        {
+          "key": "1",
+          "cn": "店铺房间外壳",
+          "en": "Shop Room Shell",
+          "file": "01_店铺房间外壳.glb",
+          "size_mb": 18.5,
+          "tris": 169859,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "2",
+          "cn": "工业排风扇",
+          "en": "Industrial Exhaust Fan",
+          "file": "02_工业排风扇.glb",
+          "size_mb": 17.5,
+          "tris": 118964,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "3",
+          "cn": "长条荧光灯管吊灯",
+          "en": "Fluorescent Tube Strip Light",
+          "file": "03_长条荧光灯管吊灯.glb",
+          "size_mb": 7.4,
+          "tris": 56616,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "4",
+          "cn": "锥罩工业吊灯",
+          "en": "Industrial Dome Pendant",
+          "file": "04_锥罩工业吊灯.glb",
+          "size_mb": 11.2,
+          "tris": 79651,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "5",
+          "cn": "红色玻璃门冷藏柜",
+          "en": "Red Glass-Door Cooler",
+          "file": "05_红色玻璃门冷藏柜.glb",
+          "size_mb": 17.2,
+          "tris": 145772,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "6",
+          "cn": "果蔬陈列台",
+          "en": "Produce Display Table",
+          "file": "06_果蔬陈列台.glb",
+          "size_mb": 16.3,
+          "tris": 172762,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "7",
+          "cn": "工业金属货架",
+          "en": "Industrial Shelving Rack",
+          "file": "07_工业金属货架.glb",
+          "size_mb": 19.0,
+          "tris": 175743,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "8",
+          "cn": "木质果蔬箱堆",
+          "en": "Stacked Wooden Crates",
+          "file": "08_木质果蔬箱堆.glb",
+          "size_mb": 13.1,
+          "tris": 115483,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "9",
+          "cn": "墙面木隔板置物架",
+          "en": "Wall Shelf with Baskets",
+          "file": "09_墙面木隔板置物架.glb",
+          "size_mb": 14.1,
+          "tris": 119677,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "10",
+          "cn": "壁挂电气控制箱",
+          "en": "Wall Electrical Control Box",
+          "file": "10_壁挂电气控制箱.glb",
+          "size_mb": 13.9,
+          "tris": 99658,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "11",
+          "cn": "工业钢管栏杆",
+          "en": "Steel Pipe Railing",
+          "file": "11_工业钢管栏杆.glb",
+          "size_mb": 13.8,
+          "tris": 119851,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "12",
+          "cn": "陶盆绿植",
+          "en": "Potted Plant",
+          "file": "12_陶盆绿植.glb",
+          "size_mb": 12.4,
+          "tris": 76814,
+          "meshes": 1,
+          "textures": 2
+        }
+      ]
+    },
+    {
+      "scene": "工业阁楼卧室",
+      "source": "loft-scene",
+      "note": "工业阁楼卧室。GLB 已归一化：单位米、原点在底面中心、真实尺寸；房间内空 3.75×3.30×2.29（外壳包围盒更大）。",
+      "assets": [
+        {
+          "key": "1",
+          "cn": "阁楼房间外壳",
+          "en": "Loft Room Shell",
+          "file": "01_阁楼房间外壳.glb",
+          "size_mb": 16.0,
+          "tris": 191964,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "2",
+          "cn": "青绿铆接钢立柱",
+          "en": "Teal Riveted Steel Frame",
+          "file": "02_青绿铆接钢立柱.glb",
+          "size_mb": 13.9,
+          "tris": 147374,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "3",
+          "cn": "红色蒸汽管道",
+          "en": "Red Steam Pipe",
+          "file": "03_红色蒸汽管道.glb",
+          "size_mb": 16.8,
+          "tris": 119217,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "4",
+          "cn": "外廊钢平台",
+          "en": "Steel Deck Platform",
+          "file": "04_外廊钢平台.glb",
+          "size_mb": 15.7,
+          "tris": 140393,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "5",
+          "cn": "黑色钢管栏杆",
+          "en": "Steel Pipe Railing",
+          "file": "05_黑色钢管栏杆.glb",
+          "size_mb": 12.3,
+          "tris": 112411,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "6",
+          "cn": "木质双人床",
+          "en": "Wooden Double Bed",
+          "file": "06_木质双人床.glb",
+          "size_mb": 13.8,
+          "tris": 175151,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "7",
+          "cn": "木书桌与椅子",
+          "en": "Wooden Desk & Chair",
+          "file": "07_木书桌与椅子.glb",
+          "size_mb": 13.6,
+          "tris": 143117,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "8",
+          "cn": "锥罩工业工作灯",
+          "en": "Industrial Cone Work Lamp",
+          "file": "08_锥罩工业工作灯.glb",
+          "size_mb": 12.3,
+          "tris": 78508,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "9",
+          "cn": "笼式吊灯",
+          "en": "Caged Hanging Lantern",
+          "file": "09_笼式吊灯.glb",
+          "size_mb": 12.1,
+          "tris": 76269,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "10",
+          "cn": "墙面瓶罐置物架",
+          "en": "Wall Bottle Shelf",
+          "file": "10_墙面瓶罐置物架.glb",
+          "size_mb": 14.0,
+          "tris": 112978,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "11",
+          "cn": "木质抽屉柜",
+          "en": "Wooden Drawer Chest",
+          "file": "11_木质抽屉柜.glb",
+          "size_mb": 12.9,
+          "tris": 116908,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "12",
+          "cn": "旧木箱堆",
+          "en": "Stacked Wooden Trunks",
+          "file": "12_旧木箱堆.glb",
+          "size_mb": 14.3,
+          "tris": 113476,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "13",
+          "cn": "多格木窗",
+          "en": "Multi-Pane Wooden Window",
+          "file": "13_多格木窗.glb",
+          "size_mb": 9.7,
+          "tris": 59554,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "14",
+          "cn": "陶盆龟背竹",
+          "en": "Potted Monstera",
+          "file": "14_陶盆龟背竹.glb",
+          "size_mb": 12.3,
+          "tris": 99307,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "15",
+          "cn": "花纹地毯",
+          "en": "Patterned Area Rug",
+          "file": "15_花纹地毯.glb",
+          "size_mb": 9.9,
+          "tris": 57967,
+          "meshes": 1,
+          "textures": 2
+        },
+        {
+          "key": "16",
+          "cn": "红色钢门",
+          "en": "Red Steel Door",
+          "file": "16_红色钢门.glb",
+          "size_mb": 11.6,
+          "tris": 89392,
+          "meshes": 1,
+          "textures": 2
+        }
+      ]
+    }
+  ]
+}

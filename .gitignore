@@ -1,8 +1,8 @@
 .DS_Store
-*.glb
-*.zip
 *.download
 batch-progress.jsonl
 downloads/
 tmp/
 
+# GLB / ZIP 已改由 Git LFS 管理（见 .gitattributes），不再整类忽略。
+# 原始下载包（含 PBR 贴图 zip）仍需手工确认后再入库。
