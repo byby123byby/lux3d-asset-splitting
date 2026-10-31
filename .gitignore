@@ -1,0 +1,8 @@
+.DS_Store
+*.glb
+*.zip
+*.download
+batch-progress.jsonl
+downloads/
+tmp/
+
