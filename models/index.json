@@ -5,6 +5,8 @@
   "origin": "底面中心",
   "total_assets": 47,
   "total_size_mb": 641.6,
+  "storage": "GitHub Release",
+  "release_url": "https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v0.9.0-legacy-models",
   "scenes": [
     {
       "scene": "微恐废弃房间",

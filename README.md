@@ -13,11 +13,11 @@
 ## 目录
 
 - `references/`：已裁好的单组件参考图。
-- `models/`：已生成并归一化的单件 GLB，按场景中文目录归档（见下表）。
+- `models/`：模型索引与场景布局元数据；GLB 从 Releases 下载。
 - `tools/`：参考图裁切、LUX 3D 批处理与归档脚本。
 - `docs/`：资产清单与协作说明。
 
-## 已入库的场景
+## 历史场景模型
 
 | 场景 | 目录 | 件数 | 体积 |
 |---|---|---|---|
@@ -32,24 +32,18 @@
 每个场景目录下若有 `layout.json`，即表示该批次已做归一化（单位米、原点在底面中心、
 真实尺寸），按其中的 `position_gltf` + `rotation_y_deg` 摆放即可复现整体场景。
 
-## GLB 存储方式
+## 大文件存储方式
 
-`*.glb` / `*.zip` 由 **Git LFS** 管理（见 `.gitattributes`）。首次克隆需先安装 LFS：
+GLB 和 ZIP 统一存放在 **GitHub Releases**，主分支只保留参考图、模型清单、SHA-256、布局元数据和重组说明。克隆仓库不需要安装 Git LFS。
 
-```bash
-git lfs install
-git clone https://github.com/byby123byby/lux3d-asset-splitting.git
-```
-
-只想要文件、不想装 LFS 时，可在 GitHub 网页上按文件逐个下载。
-
-> LFS 免费额度为 1 GB 存储 / 1 GB 月流量。当前已用约 642 MB，新增批次前请留意余量；
-> 原始下载包（含 PBR 贴图的 zip 与重复的裸 GLB，共约 3.6 GB）**不入库**。
+分片包的使用方法：下载同一压缩包的全部 `.part-*` 文件及对应的 `reassemble_*.py`，在同一目录执行重组脚本。脚本会自动校验 SHA-256。
 
 ## Release 下载
 
+- [`v0.9.0-legacy-models`](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v0.9.0-legacy-models)：原 Git LFS 中的 47 个历史场景模型。
 - [`v1.0.0-assets`](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v1.0.0-assets)：二层右侧、一层与最下层，共 72 个 LUX 3D 单组件。
 - [`v2.0.0-interactive-assets`](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v2.0.0-interactive-assets)：新增房间中由主任务处理的 33 个交互/可动拆件。
+- [`v2.1.0-collaborator-assets`](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v2.1.0-collaborator-assets)：协作者生成并通过验证的 32 个单组件。
 
 新增房间的 65 张去重单组件参考图位于 `references/新增房间/`；玩法循环、结局分镜和交互卡片规范见 `docs/交互组件设计.md`。大体积 GLB 使用 Release 分片存放，不再占用 Git LFS 额度。
 

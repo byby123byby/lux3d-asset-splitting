@@ -1,4 +1,1 @@
-# 大体积 3D 资产走 Git LFS（远端 1GB 存储额度，勿提交原始下载包）
-*.glb filter=lfs diff=lfs merge=lfs -text
-*.gltf filter=lfs diff=lfs merge=lfs -text
-*.zip filter=lfs diff=lfs merge=lfs -text
+# 大体积 3D 资产统一存放在 GitHub Releases，不再使用 Git LFS。
