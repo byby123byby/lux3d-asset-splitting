@@ -46,6 +46,13 @@ git clone https://github.com/byby123byby/lux3d-asset-splitting.git
 > LFS 免费额度为 1 GB 存储 / 1 GB 月流量。当前已用约 642 MB，新增批次前请留意余量；
 > 原始下载包（含 PBR 贴图的 zip 与重复的裸 GLB，共约 3.6 GB）**不入库**。
 
+## Release 下载
+
+- [`v1.0.0-assets`](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v1.0.0-assets)：二层右侧、一层与最下层，共 72 个 LUX 3D 单组件。
+- [`v2.0.0-interactive-assets`](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v2.0.0-interactive-assets)：新增房间中由主任务处理的 33 个交互/可动拆件。
+
+新增房间的 65 张去重单组件参考图位于 `references/新增房间/`；玩法循环、结局分镜和交互卡片规范见 `docs/交互组件设计.md`。大体积 GLB 使用 Release 分片存放，不再占用 Git LFS 额度。
+
 ## 资产规格
 
 - glTF 2.0，单文件内嵌贴图（2048²），保留 PBR 材质。
