@@ -1,0 +1,6 @@
+{
+  "scope": "Capsule and floor samples at 6cm intervals along a proposed two-stair route, including the middle-floor transition. Not a browser-controller test.",
+  "samples": 443,
+  "failures": [],
+  "pass": true
+}

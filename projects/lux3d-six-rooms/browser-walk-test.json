@@ -1,0 +1,123 @@
+{
+  "ready": true,
+  "errors": [],
+  "stats": {
+    "step": 0.22,
+    "surfaces": 23,
+    "colliders": 30,
+    "edges": 12668,
+    "nodes": 1855
+  },
+  "trips": [
+    {
+      "id": "101",
+      "pass": true,
+      "from": [
+        -3.3,
+        -6.42,
+        0.72
+      ],
+      "to": [
+        -3.3,
+        0.4399999999999995,
+        2.687625584351799
+      ],
+      "stalls": 0,
+      "floorMisses": 0,
+      "floorMissPoints": [],
+      "collision": null
+    },
+    {
+      "id": "102",
+      "pass": true,
+      "from": [
+        -3.3,
+        0.4399999999999995,
+        2.687625584351799
+      ],
+      "to": [
+        3.3,
+        0.4399999999999995,
+        2.687625584351799
+      ],
+      "stalls": 0,
+      "floorMisses": 0,
+      "floorMissPoints": [],
+      "collision": null
+    },
+    {
+      "id": "201",
+      "pass": true,
+      "from": [
+        3.3,
+        0.4399999999999995,
+        2.687625584351799
+      ],
+      "to": [
+        -3.3,
+        0.4399999999999995,
+        7.57580692576547
+      ],
+      "stalls": 0,
+      "floorMisses": 0,
+      "floorMissPoints": [],
+      "collision": null
+    },
+    {
+      "id": "202",
+      "pass": true,
+      "from": [
+        -3.3,
+        0.4399999999999995,
+        7.57580692576547
+      ],
+      "to": [
+        3.3,
+        0.4399999999999995,
+        7.57580692576547
+      ],
+      "stalls": 0,
+      "floorMisses": 0,
+      "floorMissPoints": [],
+      "collision": null
+    },
+    {
+      "id": "301",
+      "pass": true,
+      "from": [
+        3.3,
+        0.4399999999999995,
+        7.57580692576547
+      ],
+      "to": [
+        -3.3,
+        0.4399999999999995,
+        10.96760622388924
+      ],
+      "stalls": 0,
+      "floorMisses": 0,
+      "floorMissPoints": [],
+      "collision": null
+    },
+    {
+      "id": "302",
+      "pass": true,
+      "from": [
+        -3.3,
+        0.4399999999999995,
+        10.96760622388924
+      ],
+      "to": [
+        3.3,
+        0.4399999999999995,
+        10.96760622388924
+      ],
+      "stalls": 0,
+      "floorMisses": 0,
+      "floorMissPoints": [],
+      "collision": null
+    }
+  ],
+  "pass": true,
+  "scope": "Actual offline browser sequential room navigation from the experimental ground landing. Not an all-pairs, visual-quality, or full-world usability test."
+}

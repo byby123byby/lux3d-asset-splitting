@@ -1,0 +1,804 @@
+{
+  "status": "experimental circulation working copy, not final",
+  "lux3dSourceTask": "cn:4377207",
+  "sourceSha256": "90c4784707c2e5ab3fda9baf61f4ac916be419849ff4ac8cb7115839a4b2a217",
+  "sourceFacesBefore": 289913,
+  "sourceFacesAfterLocalCuts": 268160,
+  "meshValidationRepairedData": true,
+  "outsideCutterUniqueVerticesBefore": 127503,
+  "outsideCutterVertexRetention": 0.9999921570472852,
+  "sourceScaleTo20MetreDesignHeight": 19.951760577198655,
+  "sourceBaseZ": -0.5007025599479675,
+  "rooms": [
+    {
+      "id": "101",
+      "level": 1,
+      "side": -1,
+      "floor": 2.687625584351799,
+      "bounds": [
+        -4.6,
+        -2.0,
+        -1.4,
+        2.4
+      ],
+      "doorCenter": [
+        -3.3,
+        -1.4
+      ],
+      "clearHeight": 2.65
+    },
+    {
+      "id": "102",
+      "level": 1,
+      "side": 1,
+      "floor": 2.687625584351799,
+      "bounds": [
+        2.0,
+        4.6,
+        -1.4,
+        2.4
+      ],
+      "doorCenter": [
+        3.3,
+        -1.4
+      ],
+      "clearHeight": 2.65
+    },
+    {
+      "id": "201",
+      "level": 2,
+      "side": -1,
+      "floor": 7.57580692576547,
+      "bounds": [
+        -4.6,
+        -2.0,
+        -1.4,
+        2.4
+      ],
+      "doorCenter": [
+        -3.3,
+        -1.4
+      ],
+      "clearHeight": 2.65
+    },
+    {
+      "id": "202",
+      "level": 2,
+      "side": 1,
+      "floor": 7.57580692576547,
+      "bounds": [
+        2.0,
+        4.6,
+        -1.4,
+        2.4
+      ],
+      "doorCenter": [
+        3.3,
+        -1.4
+      ],
+      "clearHeight": 2.65
+    },
+    {
+      "id": "301",
+      "level": 3,
+      "side": -1,
+      "floor": 10.96760622388924,
+      "bounds": [
+        -4.6,
+        -2.0,
+        -1.4,
+        2.4
+      ],
+      "doorCenter": [
+        -3.3,
+        -1.4
+      ],
+      "clearHeight": 2.65
+    },
+    {
+      "id": "302",
+      "level": 3,
+      "side": 1,
+      "floor": 10.96760622388924,
+      "bounds": [
+        2.0,
+        4.6,
+        -1.4,
+        2.4
+      ],
+      "doorCenter": [
+        3.3,
+        -1.4
+      ],
+      "clearHeight": 2.65
+    }
+  ],
+  "localAddedObjects": [
+    "Room 101 floor",
+    "Room 101 entry landing",
+    "Room 101 inner side wall",
+    "Room 101 outer side wall",
+    "Room 101 rear lining",
+    "Room 101 ceiling",
+    "Room 101 door left jamb",
+    "Room 101 door right jamb",
+    "Room 101 door lintel",
+    "Room 102 floor",
+    "Room 102 entry landing",
+    "Room 102 inner side wall",
+    "Room 102 outer side wall",
+    "Room 102 rear lining",
+    "Room 102 ceiling",
+    "Room 102 door left jamb",
+    "Room 102 door right jamb",
+    "Room 102 door lintel",
+    "Room 201 floor",
+    "Room 201 entry landing",
+    "Room 201 inner side wall",
+    "Room 201 outer side wall",
+    "Room 201 rear lining",
+    "Room 201 ceiling",
+    "Room 201 door left jamb",
+    "Room 201 door right jamb",
+    "Room 201 door lintel",
+    "Room 202 floor",
+    "Room 202 entry landing",
+    "Room 202 inner side wall",
+    "Room 202 outer side wall",
+    "Room 202 rear lining",
+    "Room 202 ceiling",
+    "Room 202 door left jamb",
+    "Room 202 door right jamb",
+    "Room 202 door lintel",
+    "Room 301 floor",
+    "Room 301 entry landing",
+    "Room 301 inner side wall",
+    "Room 301 outer side wall",
+    "Room 301 rear lining",
+    "Room 301 ceiling",
+    "Room 301 door left jamb",
+    "Room 301 door right jamb",
+    "Room 301 door lintel",
+    "Room 302 floor",
+    "Room 302 entry landing",
+    "Room 302 inner side wall",
+    "Room 302 outer side wall",
+    "Room 302 rear lining",
+    "Room 302 ceiling",
+    "Room 302 door left jamb",
+    "Room 302 door right jamb",
+    "Room 302 door lintel"
+  ],
+  "unresolved": [
+    "Appearance needs inspection; local walkway and stairs are unfinished.",
+    "Room, corridors, stairs and actual browser walking must all be retested.",
+    "Lux3D shell has visible geometry and material defects."
+  ],
+  "newLux3DGenerationCharge": false,
+  "landingClearanceEdit": {
+    "roomIds": [
+      "201",
+      "202",
+      "301"
+    ],
+    "description": "Extended source-shell clearance at front edge of three existing landings after measured capsule contact",
+    "blenderBooleanSolver": "FAST",
+    "meshValidationChanged": false
+  },
+  "localCirculationObjects": [
+    "Circulation level 1 transverse walkway",
+    "Circulation level 2 transverse walkway",
+    "Circulation level 3 transverse walkway",
+    "Stair 1 left step 1",
+    "Stair 1 left step 2",
+    "Stair 1 left step 3",
+    "Stair 1 left step 4",
+    "Stair 1 left step 5",
+    "Stair 1 left step 6",
+    "Stair 1 left step 7",
+    "Stair 1 left step 8",
+    "Stair 1 left step 9",
+    "Stair 1 left step 10",
+    "Stair 1 left step 11",
+    "Stair 1 left step 12",
+    "Stair 1 left step 13",
+    "Stair 1 left step 14",
+    "Stair 1 turning landing",
+    "Stair 1 right step 1",
+    "Stair 1 right step 2",
+    "Stair 1 right step 3",
+    "Stair 1 right step 4",
+    "Stair 1 right step 5",
+    "Stair 1 right step 6",
+    "Stair 1 right step 7",
+    "Stair 1 right step 8",
+    "Stair 1 right step 9",
+    "Stair 1 right step 10",
+    "Stair 1 right step 11",
+    "Stair 1 right step 12",
+    "Stair 1 right step 13",
+    "Stair 1 right step 14",
+    "Stair 1 right step 15",
+    "Stair 2 left step 1",
+    "Stair 2 left step 2",
+    "Stair 2 left step 3",
+    "Stair 2 left step 4",
+    "Stair 2 left step 5",
+    "Stair 2 left step 6",
+    "Stair 2 left step 7",
+    "Stair 2 left step 8",
+    "Stair 2 left step 9",
+    "Stair 2 left step 10",
+    "Stair 2 turning landing",
+    "Stair 2 right step 1",
+    "Stair 2 right step 2",
+    "Stair 2 right step 3",
+    "Stair 2 right step 4",
+    "Stair 2 right step 5",
+    "Stair 2 right step 6",
+    "Stair 2 right step 7",
+    "Stair 2 right step 8",
+    "Stair 2 right step 9",
+    "Stair 2 right step 10"
+  ],
+  "stairRoutePointsBlenderZUp": [
+    [
+      -0.81,
+      -2.242857142857143,
+      2.8561835616419256
+    ],
+    [
+      -0.81,
+      -1.9285714285714284,
+      3.0247415389320524
+    ],
+    [
+      -0.81,
+      -1.6142857142857143,
+      3.193299516222179
+    ],
+    [
+      -0.81,
+      -1.2999999999999998,
+      3.3618574935123053
+    ],
+    [
+      -0.81,
+      -0.9857142857142854,
+      3.530415470802432
+    ],
+    [
+      -0.81,
+      -0.6714285714285712,
+      3.6989734480925582
+    ],
+    [
+      -0.81,
+      -0.35714285714285665,
+      3.867531425382685
+    ],
+    [
+      -0.81,
+      -0.042857142857142566,
+      4.036089402672811
+    ],
+    [
+      -0.81,
+      0.2714285714285719,
+      4.204647379962938
+    ],
+    [
+      -0.81,
+      0.5857142857142864,
+      4.373205357253065
+    ],
+    [
+      -0.81,
+      0.9000000000000005,
+      4.541763334543191
+    ],
+    [
+      -0.81,
+      1.2142857142857149,
+      4.710321311833318
+    ],
+    [
+      -0.81,
+      1.5285714285714294,
+      4.878879289123445
+    ],
+    [
+      -0.81,
+      1.8428571428571436,
+      5.047437266413571
+    ],
+    [
+      -0.81,
+      2.37,
+      5.047437266413571
+    ],
+    [
+      0.81,
+      2.37,
+      5.047437266413571
+    ],
+    [
+      0.81,
+      1.8533333333333333,
+      5.215995243703698
+    ],
+    [
+      0.81,
+      1.5599999999999998,
+      5.3845532209938245
+    ],
+    [
+      0.81,
+      1.2666666666666666,
+      5.5531111982839505
+    ],
+    [
+      0.81,
+      0.9733333333333334,
+      5.7216691755740765
+    ],
+    [
+      0.81,
+      0.6799999999999999,
+      5.890227152864204
+    ],
+    [
+      0.81,
+      0.38666666666666655,
+      6.05878513015433
+    ],
+    [
+      0.81,
+      0.09333333333333332,
+      6.227343107444456
+    ],
+    [
+      0.81,
+      -0.1999999999999999,
+      6.395901084734584
+    ],
+    [
+      0.81,
+      -0.49333333333333335,
+      6.56445906202471
+    ],
+    [
+      0.81,
+      -0.7866666666666668,
+      6.733017039314836
+    ],
+    [
+      0.81,
+      -1.0800000000000003,
+      6.901575016604964
+    ],
+    [
+      0.81,
+      -1.3733333333333333,
+      7.07013299389509
+    ],
+    [
+      0.81,
+      -1.6666666666666667,
+      7.238690971185216
+    ],
+    [
+      0.81,
+      -1.9600000000000002,
+      7.407248948475344
+    ],
+    [
+      0.81,
+      -2.253333333333333,
+      7.57580692576547
+    ],
+    [
+      -0.81,
+      -2.1799999999999997,
+      7.745396890671659
+    ],
+    [
+      -0.81,
+      -1.74,
+      7.914986855577847
+    ],
+    [
+      -0.81,
+      -1.2999999999999998,
+      8.084576820484035
+    ],
+    [
+      -0.81,
+      -0.8599999999999997,
+      8.254166785390224
+    ],
+    [
+      -0.81,
+      -0.41999999999999965,
+      8.423756750296413
+    ],
+    [
+      -0.81,
+      0.020000000000000295,
+      8.5933467152026
+    ],
+    [
+      -0.81,
+      0.4600000000000007,
+      8.762936680108789
+    ],
+    [
+      -0.81,
+      0.9000000000000006,
+      8.932526645014978
+    ],
+    [
+      -0.81,
+      1.3400000000000005,
+      9.102116609921167
+    ],
+    [
+      -0.81,
+      1.7800000000000005,
+      9.271706574827355
+    ],
+    [
+      -0.81,
+      2.37,
+      9.271706574827355
+    ],
+    [
+      0.81,
+      2.37,
+      9.271706574827355
+    ],
+    [
+      0.81,
+      1.78,
+      9.441296539733543
+    ],
+    [
+      0.81,
+      1.34,
+      9.610886504639732
+    ],
+    [
+      0.81,
+      0.8999999999999999,
+      9.78047646954592
+    ],
+    [
+      0.81,
+      0.4599999999999997,
+      9.950066434452108
+    ],
+    [
+      0.81,
+      0.01999999999999974,
+      10.119656399358297
+    ],
+    [
+      0.81,
+      -0.4200000000000002,
+      10.289246364264486
+    ],
+    [
+      0.81,
+      -0.8600000000000005,
+      10.458836329170675
+    ],
+    [
+      0.81,
+      -1.3000000000000005,
+      10.628426294076863
+    ],
+    [
+      0.81,
+      -1.7400000000000004,
+      10.79801625898305
+    ],
+    [
+      0.81,
+      -2.1800000000000006,
+      10.96760622388924
+    ]
+  ],
+  "roomFragmentClip": {
+    "inputTriangles": 268650,
+    "outputTriangles": 256107,
+    "candidateTriangles": 27644,
+    "scope": "Source mesh clipped only within six enlarged room volumes; source UV interpolated at cut edges",
+    "visualAndWalkingReview": "pending"
+  },
+  "groundAccess": {
+    "status": "experimental, pending visual and browser tests",
+    "lowerLandingHeight": 0.72,
+    "upperFloorHeight": 2.687625584351799,
+    "steps": 12,
+    "rise": 0.16396879869598327,
+    "tread": 0.2125,
+    "routePointsBlenderZUp": [
+      [
+        -3.3,
+        -6.42,
+        0.72
+      ],
+      [
+        -3.3,
+        -5.9937499999999995,
+        0.8839687986959832
+      ],
+      [
+        -3.3,
+        -5.781249999999999,
+        1.0479375973919665
+      ],
+      [
+        -3.3,
+        -5.56875,
+        1.21190639608795
+      ],
+      [
+        -3.3,
+        -5.356249999999999,
+        1.3758751947839332
+      ],
+      [
+        -3.3,
+        -5.14375,
+        1.5398439934799164
+      ],
+      [
+        -3.3,
+        -4.9312499999999995,
+        1.7038127921758996
+      ],
+      [
+        -3.3,
+        -4.718749999999999,
+        1.867781590871883
+      ],
+      [
+        -3.3,
+        -4.50625,
+        2.031750389567866
+      ],
+      [
+        -3.3,
+        -4.293749999999999,
+        2.1957191882638494
+      ],
+      [
+        -3.3,
+        -4.08125,
+        2.3596879869598326
+      ],
+      [
+        -3.3,
+        -3.8687499999999995,
+        2.523656785655816
+      ],
+      [
+        -3.3,
+        -3.65625,
+        2.6876255843517995
+      ],
+      [
+        -3.3,
+        -3.34,
+        2.687625584351799
+      ]
+    ],
+    "description": "One locally repaired front staircase to first-floor walkway. Other front stair retained as source geometry."
+  },
+  "componentAssembly": {
+    "status": "provisional, requires collision and visual inspection",
+    "wallTask": "cn:4451369",
+    "wallSha256": "7d4be55fd969c342434232fe0f2c892e8699d8023a756e597976e0aade442862",
+    "wallInstances": [
+      "Lux3D wall 101 inner",
+      "Lux3D wall 101 outer",
+      "Lux3D wall 102 inner",
+      "Lux3D wall 102 outer",
+      "Lux3D wall 201 inner",
+      "Lux3D wall 201 outer",
+      "Lux3D wall 202 inner",
+      "Lux3D wall 202 outer",
+      "Lux3D wall 301 inner",
+      "Lux3D wall 301 outer",
+      "Lux3D wall 302 inner",
+      "Lux3D wall 302 outer"
+    ],
+    "wallFacesBeforeOptimization": 96007,
+    "wallFacesAfterOptimization": 14401,
+    "awningTask": "cn:4379146",
+    "awningRefinedSha256": "b418c10f2ff20ba96e8fc32e82104f0596e192095a4921f6401ae8a4d2dc8022",
+    "awningInstances": [
+      "Lux3D canopy over room 201",
+      "Lux3D canopy over room 202",
+      "Lux3D canopy over room 102"
+    ],
+    "localChanges": "Room side lining replacements, wall geometry optimization and calibrated canopy placements; not final facade or market-stall design."
+  },
+  "phoneAssembly": {
+    "status": "provisional, placement, support and circulation unverified",
+    "sourceTask": "cn:4451654",
+    "sourceSha256": "de3d71f34a1a451b37e7f12234ecfe81e23cb7bb9cd78f51187cde86de91c712",
+    "instances": [
+      "Lux3D phone booth 102",
+      "Lux3D phone booth 201",
+      "Lux3D phone booth 202",
+      "Lux3D phone booth 301"
+    ],
+    "supportPads": [
+      "Phone pad 102",
+      "Phone pad 201",
+      "Phone pad 202",
+      "Phone pad 301"
+    ],
+    "sourceFaces": 98167,
+    "optimizedFaces": 34358
+  },
+  "facadeAssembly": {
+    "status": "provisional, visual and walking checks pending",
+    "sourceTask": "cn:4451369",
+    "replaced": [
+      "Lux3D facade 101 rear lining",
+      "Lux3D facade 101 door left jamb",
+      "Lux3D facade 101 door right jamb",
+      "Lux3D facade 101 door lintel",
+      "Lux3D facade 102 rear lining",
+      "Lux3D facade 102 door left jamb",
+      "Lux3D facade 102 door right jamb",
+      "Lux3D facade 102 door lintel",
+      "Lux3D facade 201 rear lining",
+      "Lux3D facade 201 door left jamb",
+      "Lux3D facade 201 door right jamb",
+      "Lux3D facade 201 door lintel",
+      "Lux3D facade 202 rear lining",
+      "Lux3D facade 202 door left jamb",
+      "Lux3D facade 202 door right jamb",
+      "Lux3D facade 202 door lintel",
+      "Lux3D facade 301 rear lining",
+      "Lux3D facade 301 door left jamb",
+      "Lux3D facade 301 door right jamb",
+      "Lux3D facade 301 door lintel",
+      "Lux3D facade 302 rear lining",
+      "Lux3D facade 302 door left jamb",
+      "Lux3D facade 302 door right jamb",
+      "Lux3D facade 302 door lintel"
+    ],
+    "sourceFaces": 96007,
+    "optimizedFaces": 1920,
+    "note": "Nonuniformly resized modules retain source UV textures; material distortion requires visual review."
+  },
+  "marketAssembly": {
+    "status": "provisional; source overlap, support, visibility and circulation need inspection",
+    "sourceTask": "cn:4451977",
+    "sourceSha256": "78e5871bf056773b67f42877eb1ad59c77c84768e4e9a6732cbcac19101a7e28",
+    "sourceFaces": 98634,
+    "optimizedFaces": 39452,
+    "instances": [
+      "Lux3D market counter 201",
+      "Lux3D market counter 202",
+      "Lux3D market counter 102"
+    ],
+    "supportPads": [
+      "Market projection pad 201",
+      "Market projection pad 202",
+      "Market projection pad 102"
+    ],
+    "movedCanopies": [
+      "Lux3D canopy over room 201",
+      "Lux3D canopy over room 202",
+      "Lux3D canopy over room 102"
+    ],
+    "note": "Street stalls are placed on outward pads to preserve access through six room doors."
+  },
+  "lightingStudy": {
+    "status": "provisional, rendered appearance and walking need verification",
+    "objects": [
+      "Market lamp housing 201",
+      "Market lamp warm diffuser 201",
+      "Market warm pool 201",
+      "Market lamp housing 202",
+      "Market lamp warm diffuser 202",
+      "Market warm pool 202",
+      "Market lamp housing 102",
+      "Market lamp warm diffuser 102",
+      "Market warm pool 102"
+    ],
+    "description": "Three local warm emissive fixtures and glTF punctual point lights beneath the market awnings; no extra Lux3D generation."
+  },
+  "walkSurfaceStudy": {
+    "status": "provisional, actual geometry and navigation must be rechecked",
+    "sourceTask": "cn:4451369",
+    "surfaces": [
+      "Room 101 floor",
+      "Room 101 entry landing",
+      "Room 102 floor",
+      "Room 102 entry landing",
+      "Room 201 floor",
+      "Room 201 entry landing",
+      "Room 202 floor",
+      "Room 202 entry landing",
+      "Room 301 floor",
+      "Room 301 entry landing",
+      "Room 302 floor",
+      "Room 302 entry landing",
+      "Circulation level 1 transverse walkway",
+      "Circulation level 2 transverse walkway",
+      "Circulation level 3 transverse walkway",
+      "Stair 1 left step 1",
+      "Stair 1 left step 2",
+      "Stair 1 left step 3",
+      "Stair 1 left step 4",
+      "Stair 1 left step 5",
+      "Stair 1 left step 6",
+      "Stair 1 left step 7",
+      "Stair 1 left step 8",
+      "Stair 1 left step 9",
+      "Stair 1 left step 10",
+      "Stair 1 left step 11",
+      "Stair 1 left step 12",
+      "Stair 1 left step 13",
+      "Stair 1 left step 14",
+      "Stair 1 turning landing",
+      "Stair 1 right step 1",
+      "Stair 1 right step 2",
+      "Stair 1 right step 3",
+      "Stair 1 right step 4",
+      "Stair 1 right step 5",
+      "Stair 1 right step 6",
+      "Stair 1 right step 7",
+      "Stair 1 right step 8",
+      "Stair 1 right step 9",
+      "Stair 1 right step 10",
+      "Stair 1 right step 11",
+      "Stair 1 right step 12",
+      "Stair 1 right step 13",
+      "Stair 1 right step 14",
+      "Stair 1 right step 15",
+      "Stair 2 left step 1",
+      "Stair 2 left step 2",
+      "Stair 2 left step 3",
+      "Stair 2 left step 4",
+      "Stair 2 left step 5",
+      "Stair 2 left step 6",
+      "Stair 2 left step 7",
+      "Stair 2 left step 8",
+      "Stair 2 left step 9",
+      "Stair 2 left step 10",
+      "Stair 2 turning landing",
+      "Stair 2 right step 1",
+      "Stair 2 right step 2",
+      "Stair 2 right step 3",
+      "Stair 2 right step 4",
+      "Stair 2 right step 5",
+      "Stair 2 right step 6",
+      "Stair 2 right step 7",
+      "Stair 2 right step 8",
+      "Stair 2 right step 9",
+      "Stair 2 right step 10",
+      "Ground access lower landing",
+      "Ground access step 1",
+      "Ground access step 2",
+      "Ground access step 3",
+      "Ground access step 4",
+      "Ground access step 5",
+      "Ground access step 6",
+      "Ground access step 7",
+      "Ground access step 8",
+      "Ground access step 9",
+      "Ground access step 10",
+      "Ground access step 11",
+      "Ground access step 12"
+    ],
+    "note": "Thin fitted copies of Lux3D panel replace procedural walkable boxes; texture deformation and support need inspection."
+  }
+}

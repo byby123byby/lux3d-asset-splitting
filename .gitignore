@@ -8,3 +8,6 @@ tmp/
 *.glb
 *.gltf
 *.zip
+
+# 六房间游戏当前协作基线需要直接随项目克隆。
+!projects/lux3d-six-rooms/circulation-working.glb

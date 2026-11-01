@@ -1,0 +1,288 @@
+{
+  "entry": "actual offline browser; character starts at experimental ground landing",
+  "trips": [
+    {
+      "from": "ground-start",
+      "to": "101",
+      "pass": true,
+      "travelled": 7.5154441435929815,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "101",
+      "to": "302",
+      "pass": true,
+      "travelled": 34.46358437393119,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "302",
+      "to": "301",
+      "pass": true,
+      "travelled": 11.986761902332262,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "301",
+      "to": "302",
+      "pass": true,
+      "travelled": 11.986761902332233,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "302",
+      "to": "202",
+      "pass": true,
+      "travelled": 22.921058373537292,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "202",
+      "to": "302",
+      "pass": true,
+      "travelled": 22.921058373537377,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "302",
+      "to": "201",
+      "pass": true,
+      "travelled": 21.160775472731416,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "201",
+      "to": "302",
+      "pass": true,
+      "travelled": 21.160865866206564,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "302",
+      "to": "102",
+      "pass": true,
+      "travelled": 36.22329583143028,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "102",
+      "to": "302",
+      "pass": true,
+      "travelled": 36.22358437393305,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "302",
+      "to": "101",
+      "pass": true,
+      "travelled": 34.4632762823594,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "101",
+      "to": "301",
+      "pass": true,
+      "travelled": 36.223301473127094,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "301",
+      "to": "202",
+      "pass": true,
+      "travelled": 24.681033260088327,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "202",
+      "to": "301",
+      "pass": true,
+      "travelled": 24.681052477123785,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "301",
+      "to": "201",
+      "pass": true,
+      "travelled": 22.920976600079143,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "201",
+      "to": "301",
+      "pass": true,
+      "travelled": 22.92105837353921,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "301",
+      "to": "102",
+      "pass": true,
+      "travelled": 37.98337106548854,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "102",
+      "to": "301",
+      "pass": true,
+      "travelled": 37.98358437393182,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "301",
+      "to": "101",
+      "pass": true,
+      "travelled": 36.22355790421602,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "101",
+      "to": "202",
+      "pass": true,
+      "travelled": 21.769287902726376,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "202",
+      "to": "201",
+      "pass": true,
+      "travelled": 11.986761902333683,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "201",
+      "to": "202",
+      "pass": true,
+      "travelled": 11.986761902332205,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "202",
+      "to": "102",
+      "pass": true,
+      "travelled": 23.529287902726765,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "102",
+      "to": "202",
+      "pass": true,
+      "travelled": 23.529147884631925,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "202",
+      "to": "101",
+      "pass": true,
+      "travelled": 21.76923331357625,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "101",
+      "to": "201",
+      "pass": true,
+      "travelled": 23.529066656362033,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "201",
+      "to": "102",
+      "pass": true,
+      "travelled": 25.2892879027263,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "102",
+      "to": "201",
+      "pass": true,
+      "travelled": 25.289287902728006,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "201",
+      "to": "101",
+      "pass": true,
+      "travelled": 23.529066656359873,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "101",
+      "to": "102",
+      "pass": true,
+      "travelled": 11.986761902333456,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    },
+    {
+      "from": "102",
+      "to": "101",
+      "pass": true,
+      "travelled": 11.986761902333114,
+      "stalls": 0,
+      "floorMisses": 0,
+      "collision": null
+    }
+  ],
+  "distinctOrderedRoomPairs": 30,
+  "allThirtyPairsPassed": true,
+  "errors": [],
+  "scope": "Actual character movement for each ordered room pair, no teleports, plus an initial trip from ground. Not an exhaustive ground-route or visual-quality test."
+}

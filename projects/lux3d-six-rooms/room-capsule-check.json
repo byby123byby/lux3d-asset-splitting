@@ -1,0 +1,46 @@
+{
+  "source": "Direct exported GLB triangles and transforms; source shell included in collisions",
+  "capsule": {
+    "radius": 0.21,
+    "lowerCenterAboveFeet": 0.44,
+    "upperCenterAboveFeet": 1.5
+  },
+  "meshCount": 148,
+  "roomFloorMeshes": 12,
+  "rooms": [
+    {
+      "id": "101",
+      "samples": 840,
+      "failed": 0
+    },
+    {
+      "id": "102",
+      "samples": 840,
+      "failed": 0
+    },
+    {
+      "id": "201",
+      "samples": 840,
+      "failed": 0
+    },
+    {
+      "id": "202",
+      "samples": 840,
+      "failed": 0
+    },
+    {
+      "id": "301",
+      "samples": 840,
+      "failed": 0
+    },
+    {
+      "id": "302",
+      "samples": 840,
+      "failed": 0
+    }
+  ],
+  "failures": [],
+  "missingFloors": [],
+  "scope": "Room interiors on 10cm grid and 3 door-axis lanes at 5cm spacing. Does NOT prove inter-floor stairs or front-entrance connections.",
+  "pass": true
+}

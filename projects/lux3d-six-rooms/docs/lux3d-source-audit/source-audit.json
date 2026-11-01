@@ -1,0 +1,164 @@
+{
+  "audit_date": "2026-10-26",
+  "read_only": true,
+  "sources": {
+    "original": {
+      "source_task": "cn:4284461",
+      "file": "outputs/lux3d-cyber-street-v1/assets/cyber-street-01/glb.glb",
+      "bytes": 20564260,
+      "sha256": "c0221355dc48e92d2c25b9c19ceaf9705cf4bc4ff7a63ee162101c3904a4a837",
+      "imported_world_geometry_sha256": "ec408d3bc7309d2d6fa0e9adaa4a373b575b760799f0f3cbcff22ea9957a7142",
+      "mesh_objects": 1,
+      "mesh_statistics": [
+        {
+          "vertices_imported": 188781,
+          "faces": 190882,
+          "material_slots": 1,
+          "uv_layers": 1,
+          "weld_tolerance": 4.79172945022583e-08,
+          "vertices_after_seam_weld": 91787,
+          "connected_components_after_seam_weld": 196,
+          "largest_components_vertex_counts": [
+            87645,
+            115,
+            111,
+            107,
+            95,
+            85,
+            83,
+            74,
+            69,
+            69,
+            69,
+            68,
+            63,
+            62,
+            61,
+            60,
+            60,
+            57,
+            54,
+            51
+          ],
+          "boundary_edges_after_seam_weld": 772,
+          "nonmanifold_edges_after_seam_weld": 2248
+        }
+      ],
+      "bounds_blender_z_up": {
+        "min": [
+          -0.12555146217346191,
+          -0.148499995470047,
+          -0.2395864725112915
+        ],
+        "max": [
+          0.12555146217346191,
+          0.148499995470047,
+          0.2395864725112915
+        ],
+        "dimensions": [
+          0.25110292434692383,
+          0.296999990940094,
+          0.479172945022583
+        ]
+      },
+      "images": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "channels": 4
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "channels": 4
+        }
+      ]
+    },
+    "material_v2": {
+      "source_task": "cn:4284929",
+      "file": "outputs/lux3d-cyber-street-material-v2/assets/cyber-street-material-v2/glb.glb",
+      "bytes": 15679796,
+      "sha256": "06364484d1da0bace9e5834fbf81f5e184e17f36ae9fcf36f9a381f0e6e80e5e",
+      "imported_world_geometry_sha256": "ec408d3bc7309d2d6fa0e9adaa4a373b575b760799f0f3cbcff22ea9957a7142",
+      "mesh_objects": 1,
+      "mesh_statistics": [
+        {
+          "vertices_imported": 188781,
+          "faces": 190882,
+          "material_slots": 1,
+          "uv_layers": 1,
+          "weld_tolerance": 4.79172945022583e-08,
+          "vertices_after_seam_weld": 91787,
+          "connected_components_after_seam_weld": 196,
+          "largest_components_vertex_counts": [
+            87645,
+            115,
+            111,
+            107,
+            95,
+            85,
+            83,
+            74,
+            69,
+            69,
+            69,
+            68,
+            63,
+            62,
+            61,
+            60,
+            60,
+            57,
+            54,
+            51
+          ],
+          "boundary_edges_after_seam_weld": 772,
+          "nonmanifold_edges_after_seam_weld": 2248
+        }
+      ],
+      "bounds_blender_z_up": {
+        "min": [
+          -0.12555146217346191,
+          -0.148499995470047,
+          -0.2395864725112915
+        ],
+        "max": [
+          0.12555146217346191,
+          0.148499995470047,
+          0.2395864725112915
+        ],
+        "dimensions": [
+          0.25110292434692383,
+          0.296999990940094,
+          0.479172945022583
+        ]
+      },
+      "images": [
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "channels": 4
+        },
+        {
+          "size": [
+            2048,
+            2048
+          ],
+          "channels": 4
+        }
+      ]
+    }
+  },
+  "geometry_identical_in_import_order": true,
+  "limits": [
+    "Mesh or component counts alone do not establish navigable interiors.",
+    "No source geometry was edited or regenerated.",
+    "No paid service was called."
+  ]
+}
