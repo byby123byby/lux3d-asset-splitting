@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>交互卡片原型</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header><p>蓝蚀 / REVIVE · 第 08 天</p><h1>安全屋交互记录</h1><span>从蓝雾中带回物资，让每一次选择帮助你活到救援。</span></header>
+    <nav aria-label="场景选择">
+      <button class="tab active" data-scene="sugar">糖水</button>
+      <button class="tab" data-scene="ice">冰块</button>
+      <button class="tab" data-scene="register">收银机</button>
+    </nav>
+    <section class="stage">
+      <figure class="visual"><img id="card-art" src="卡片视觉/糖水拾取卡.png" alt="糖水拾取卡视觉概念"><figcaption>旧纸卡视觉样稿 · 文字由游戏界面叠加</figcaption></figure>
+      <article class="card" aria-live="polite">
+        <div class="badge" id="badge">拾取卡</div>
+        <div class="icon" id="icon">🥫</div>
+        <p class="eyebrow" id="eyebrow">已发现物品</p>
+        <h2 id="title">半破糖水罐</h2>
+        <p id="description">罐身破损，但剩余糖水仍可饮用。</p>
+        <dl id="stats"></dl>
+        <div id="choices" class="choices"></div>
+        <button id="action" class="primary">拾取</button>
+        <button id="reset" class="ghost">重新体验</button>
+      </article>
+      <aside><h3>当前流程</h3><ol id="flow"></ol></aside>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
