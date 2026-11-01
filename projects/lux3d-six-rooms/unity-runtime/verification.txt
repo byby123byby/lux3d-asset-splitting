@@ -1,0 +1,1 @@
+PASS: original approved heroine has valid skin/bones and walk animation changes bone pose; original movie played to natural completion; input locked during movie; player spawned outside bedroom at (-0.03, 6.96, -0.63); closed door blocks movement; hinged door opens; walking enters bedroom; room wall/floor bounds contain player.

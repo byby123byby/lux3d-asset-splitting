@@ -1,0 +1,1 @@
+PASS movie natural completion, door spawn, closed-door collision, open-door movement; room FPS=29.6, p95_ms=35.3, worst_ms=36.7, allocated_mb=266, reserved_mb=369

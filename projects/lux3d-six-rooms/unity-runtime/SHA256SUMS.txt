@@ -1,0 +1,2 @@
+b65c0dee9a196cb0284a8f82308766f9d433d2c87fe22dd0d358fd09ff7925be  ALLEY-Lite-macOS.tar.gz
+c43cef38565bd41e6c5ebc03240396c3335b334ce45afa8f717cf13db9abf294  ALLEY-macOS.tar.gz

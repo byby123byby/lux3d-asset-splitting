@@ -1,0 +1,1506 @@
+{
+  "ALLEY-Lite.app": {
+    "ALLEY-Lite.app/Contents/Info.plist": {
+      "bytes": 1517,
+      "sha256": "1df570fa01fea24a25f96d6acd5222ed1957b44a83abd315a5fa017dcde42843",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/_CodeSignature/CodeResources": {
+      "bytes": 41685,
+      "sha256": "7c1c69b19dd72cb6c873d2b7b88e645f632fb0f2a8efeb5a6b8cc94dc11967b3",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MacOS/ALLEY - 01 Lite": {
+      "bytes": 116084,
+      "sha256": "0bc68135bbdc3495b321b569234f3092de4ce7c6c7b452af16ff242fb30df926",
+      "mode": 493
+    },
+    "ALLEY-Lite.app/Contents/PlugIns/lib_burst_generated.bundle": {
+      "bytes": 167712,
+      "sha256": "ce35fc7e494e97a2df48ba4294ae9496b0bbc988afd87ee742969adf700b53e6",
+      "mode": 493
+    },
+    "ALLEY-Lite.app/Contents/Resources/DefaultPreferences.plist": {
+      "bytes": 255,
+      "sha256": "ded1c9b6f74702f812abb4d80bc08528fd8426e17808a04cde015b4d34b498f3",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/PrivacyInfo.xcprivacy": {
+      "bytes": 81,
+      "sha256": "0a513a93916b158eaa3af7311e84eac43604ac52a6530afb33184a77805c0970",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Frameworks/libMonoPosixHelper.dylib": {
+      "bytes": 567024,
+      "sha256": "dd0ce4ec5e8b481892d4ecd1ec57c1a89303283bc4c434f686223de258bd5405",
+      "mode": 493
+    },
+    "ALLEY-Lite.app/Contents/Frameworks/libmono-native.dylib": {
+      "bytes": 1665808,
+      "sha256": "5bccdc027bf3ac1e3f2f05b5000ea2a4c72ee02412ae75707fca3e6f23d6013f",
+      "mode": 493
+    },
+    "ALLEY-Lite.app/Contents/Frameworks/UnityPlayer.dylib": {
+      "bytes": 64785408,
+      "sha256": "f54f57b197c3e52e92e00f7e789c31ff05a55f2e4394a5386c3297d0daa70b56",
+      "mode": 493
+    },
+    "ALLEY-Lite.app/Contents/Frameworks/libmonobdwgc-2.0.dylib": {
+      "bytes": 7018816,
+      "sha256": "a35e5a1c3cfa5751c93daeb6500521d0624c16fd95e258d11e480d0797eeb818",
+      "mode": 493
+    },
+    "ALLEY-Lite.app/Contents/Resources/MainMenu.nib/keyedobjects.nib": {
+      "bytes": 4792,
+      "sha256": "1fae5b7c6ee9b17a767b1636867a41b3e44eaf8f654b1c5e2cafa3261463104d",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/MainMenu.nib/designable.nib": {
+      "bytes": 5071,
+      "sha256": "57188221ba9dc889be4c9e03f0c867bce820726491e32a2fa4928681f006f308",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/data.unity3d": {
+      "bytes": 224922933,
+      "sha256": "70e1fbc9be5c46cfc2baab6d8a2d7b155808916a9380b227d4912baea0d0e577",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/app.info": {
+      "bytes": 21,
+      "sha256": "5993beefac4b958b7bc72bb2fa7bd920a3dccd78392b705bcf7004d203c35ea6",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/boot.config": {
+      "bytes": 134,
+      "sha256": "86fa3c78c07620d249928e18594a04544fb11f10365e4b8f8640dfbbd470a6b1",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/RuntimeInitializeOnLoads.json": {
+      "bytes": 493,
+      "sha256": "1908dd905af8e2186485a7f92c47465448146cd13721ff5129b07d1344a41cbc",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/ScriptingAssemblies.json": {
+      "bytes": 3276,
+      "sha256": "9120b3209301c1df32fd38d284ecbde9ace1e7c59bd8f16a51fe7dab8550bf91",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TerrainPhysicsModule.dll": {
+      "bytes": 14848,
+      "sha256": "af482637c259a39fa4f12cdeab9de8496b7ec56067ebf85f17a264ceb6707917",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Xml.Linq.dll": {
+      "bytes": 136704,
+      "sha256": "fb5890a3eb9af9f47c1f82c4ffed999db009b0190e5d6cd901196c6c85dd5dc8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.MultiplayerModule.dll": {
+      "bytes": 7168,
+      "sha256": "da77ac279de95755d098dc14b1da2974b61be6d6d7b190d30322e6c873c3988f",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.SpriteMaskModule.dll": {
+      "bytes": 17920,
+      "sha256": "ecdf98e313bf07da2867119cba6b26dccd70afe63fad57689eff64f49dcc6959",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Unity.Collections.dll": {
+      "bytes": 452096,
+      "sha256": "6f61c9e883dcd9d853eb3a615b28bf144106b1fc1b3ef0bc92bc7d7b8b0baade",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.CrashReportingModule.dll": {
+      "bytes": 15872,
+      "sha256": "0d069b77ba8f848dcf79f91bb6349e10ba86a22959db012b386c528f09853435",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.IO.Compression.FileSystem.dll": {
+      "bytes": 18432,
+      "sha256": "dd1e9c18db03b74c1aef2803a448007224d71af0b01c0eaefd8a76c57641ba18",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityAnalyticsModule.dll": {
+      "bytes": 50176,
+      "sha256": "b3b80eb3e9236cb7475e94b9131eca22f3b112e8006bba86452d0ceaeb632cc2",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UmbraModule.dll": {
+      "bytes": 13824,
+      "sha256": "f9109af88f4c9050fecc360226d497d87268f46092150fd458549ed8bb2c861e",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll": {
+      "bytes": 13824,
+      "sha256": "d67eb7c0405d6be502cbf4ebd5e192a3a841f586d7f5f5a25080d9d5499d3dc5",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/netstandard.dll": {
+      "bytes": 90624,
+      "sha256": "bf0b7eac9010b75413e4ec1a07a3453bc6a68eeb8e916fbed7c1f2777841f7c7",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.VirtualTexturingModule.dll": {
+      "bytes": 32256,
+      "sha256": "05f3c32452f3b9af6a9c7b4f65b73c35eae21f53b0339e83acb9fbef04c820ec",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll": {
+      "bytes": 25600,
+      "sha256": "488fceb4e89516138a07af7293b75f81dccc2094bad1149ba4562bb358b81fd5",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ARModule.dll": {
+      "bytes": 14848,
+      "sha256": "113cb6913127e89f0146ecf1d412e0c66fb360c5d1465d7e856c5005d22f5ecd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AccessibilityModule.dll": {
+      "bytes": 40448,
+      "sha256": "9d71c2ca1ec1dab7fafaae26b9a50a259d73c44e0fcb1a7ea1625a50abbf9471",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Configuration.dll": {
+      "bytes": 124928,
+      "sha256": "5b1f4640b3811f5738d4c146418f0cfb699758a7e54c4392a53538b05f0471f9",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.IdentifiersModule.dll": {
+      "bytes": 6144,
+      "sha256": "9ef8b64e048d821f57bad584037f6d94b5516bc4f5a5a3094ecb4062c2532323",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.GIModule.dll": {
+      "bytes": 13824,
+      "sha256": "b95a22c3d8f8dd6668fbf2e80789f69081f737731938b0cec2c4c2eb30344c07",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.SpriteShapeModule.dll": {
+      "bytes": 22016,
+      "sha256": "22296e970c2464ae38c51c7bf4c733af5ccb3e3ee7d7c1e8fca3beedb1d357c4",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TextRenderingModule.dll": {
+      "bytes": 28672,
+      "sha256": "a824f66ba7389b571fbf8f62582668b66549355c5c8bae97ed2e46784e97c7f8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Net.Http.dll": {
+      "bytes": 281600,
+      "sha256": "cb4ba464bdf95ccb0400b4785cd9eca9a7fd12d465a2b2ca7353c88cc6072db0",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll": {
+      "bytes": 54784,
+      "sha256": "44c8cbf29d01596a7b9a702535051abf1fbf780ed4bde5f9ff24b8f1e37b5b1c",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.DSPGraphModule.dll": {
+      "bytes": 20992,
+      "sha256": "7adc6a0e7271b52dd3e0a6cf290480913aaf12608b23e5c48800e9bc680a01d9",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.LocalizationModule.dll": {
+      "bytes": 16384,
+      "sha256": "f0b3ffea344b3a36cbdba7ad958665b66be777e4f08dcea77f1ac2d474338b0d",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll": {
+      "bytes": 16896,
+      "sha256": "fa4108373bd7a530322ddd4532bf3c0627a02521f4fcdbc96d99e869542967c1",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AssetBundleModule.dll": {
+      "bytes": 31232,
+      "sha256": "f964783f4f6e0775b7dc2048dad3bcb5efe4903d329e976f9ed64de1dab817dd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Unity.Burst.Unsafe.dll": {
+      "bytes": 5632,
+      "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Runtime.Serialization.dll": {
+      "bytes": 934400,
+      "sha256": "f353a75a03a536404799ba0f7475927ec5609fa8aa13fd65b72397663233466c",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.IO.Compression.dll": {
+      "bytes": 114688,
+      "sha256": "958ca1fb588831aa358a5c16595f16d1df1d7fa5479090256121e30de1f3d5f6",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Data.DataSetExtensions.dll": {
+      "bytes": 29696,
+      "sha256": "950c992936c7a8a38dee6f26df74ffef9558c15a548c2b4b8c5c65fd78e98dae",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AnimationModule.dll": {
+      "bytes": 214528,
+      "sha256": "034eeceb2406da66ca68147f7ab814741e20bf4179ee10ce814c11f6df3beba1",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AudioModule.dll": {
+      "bytes": 132096,
+      "sha256": "aff8db6d692aefe8b4307a51e8736ba55601d560b7e849d3e98ca1cb5e41da81",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.XRModule.dll": {
+      "bytes": 77824,
+      "sha256": "a0ffcc93b793f69a1e4d42b80dab9eaba22670300cef74cfd61de4a9cb6477c1",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ClusterInputModule.dll": {
+      "bytes": 17408,
+      "sha256": "92be5e7a2dd608dd59fad2e9929066500fe8e212fb95d6407ab1654064287167",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.VFXModule.dll": {
+      "bytes": 67584,
+      "sha256": "4cc2cac633dfdf483edf24dc00694886b2d2909f1fac54754747ecfc32955e97",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.InputLegacyModule.dll": {
+      "bytes": 34816,
+      "sha256": "c621dabefb2b022f256b78066769372f891e15494c48020b72e7987e7069f087",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.InputModule.dll": {
+      "bytes": 17408,
+      "sha256": "cc99d6b83e96cbd9610430a2735631f18bcfeef1beca282e7f7dc0bc2e1103d9",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityConsentModule.dll": {
+      "bytes": 5632,
+      "sha256": "cc024fec2d2c1a144c3a4c60942868720d55c6b88020fc0c833ba6ade36f22dd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.DirectorModule.dll": {
+      "bytes": 31232,
+      "sha256": "73505d02f21ad0f930fe529be2d16c4931fe82b9f7d9d2afb5fbb946c0241b38",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/mscorlib.dll": {
+      "bytes": 4625408,
+      "sha256": "f9729f62da790666685cfc30b0a7f231f5150a98e5dc9bd72e66bdbe142593bc",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.InputForUIModule.dll": {
+      "bytes": 47104,
+      "sha256": "ce6a079bff2df111312ea43403109d67aaac45c004c3e41162d90bc708590046",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ContentLoadModule.dll": {
+      "bytes": 22016,
+      "sha256": "576908a3a18682b36149154f47fa4340f678c424d025e48dc1bf1a98a7a4bca4",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.GameCenterModule.dll": {
+      "bytes": 46592,
+      "sha256": "6155865165511fad27c4d9c2d562626c17ede08cedd6bce3bad5d4008cb447e1",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.EnterpriseServices.dll": {
+      "bytes": 44544,
+      "sha256": "5a31d89b8df790868057f6d5bbc80baffbf8406720c2137f72b69f57e0070dd6",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TextCoreTextEngineModule.dll": {
+      "bytes": 323584,
+      "sha256": "02c217926eb001103fdee4b5d1eb36d8a0002bdc67e4193e5fc58e31029cbabc",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.StreamingModule.dll": {
+      "bytes": 15360,
+      "sha256": "9bf33d72156349c18f87083307698c86df25b8476229d6d183ea55db565e2b48",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.Physics2DModule.dll": {
+      "bytes": 576000,
+      "sha256": "efb33d231cbb57c30d07694cae6e20588a8b692904f769e20fa667a0a150b566",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityConnectModule.dll": {
+      "bytes": 16896,
+      "sha256": "6c4646a33de358d0c90c0c1d48169fb57db6c349f266154e9f2685222a867b6a",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.dll": {
+      "bytes": 185856,
+      "sha256": "aad1d1e1ff6e329e0dddaddc2c8a0e526455585ca59c104013e8fb4d151d0694",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll": {
+      "bytes": 3584,
+      "sha256": "e9642489739c4225afc7338593dcb04f6af371c5e59f530d4ba7b2a9cab8a50b",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll": {
+      "bytes": 17920,
+      "sha256": "9e74578241f423ee16e533ca7432710559791640640d04e04d630f88805872e4",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll": {
+      "bytes": 13824,
+      "sha256": "ebb0d1b8d9727c64982056fbf06d60ad5a6c2ecc169c8f05f571bd3ab4aff6dd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ShaderRuntimeModule.dll": {
+      "bytes": 14848,
+      "sha256": "44574602b74fb33ca8158c7fdc3b3f1610fa1022e700cde610f5410fdde1d6de",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UIElementsModule.dll": {
+      "bytes": 2441728,
+      "sha256": "ae2da580eeaa58a402b5214f79846b408a46370224fcb95cf558c4504973a517",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Unity.Mathematics.dll": {
+      "bytes": 752640,
+      "sha256": "ee93a74fec8974975097d35165d03067d8f52f88db39e2e6a1aa6fcadcf9e360",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.VectorGraphicsModule.dll": {
+      "bytes": 242176,
+      "sha256": "c0fe9f7e525d0a6b6929c185762328e9db5b6232703e774e1993d7872d480193",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UIModule.dll": {
+      "bytes": 38912,
+      "sha256": "a9872219c83c0e1e5a8528e5d59b3993b7228c1d1c4cc26250a7ee570b652ad3",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityCurlModule.dll": {
+      "bytes": 15360,
+      "sha256": "d530978a5355a95c9b71195bede4efad7a006a7dfbf242368ca900b69fb4f9ff",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.SubstanceModule.dll": {
+      "bytes": 18432,
+      "sha256": "64af116eb6112f6871f7ffb5f158417671e1c06efc0c980e1ba5ff8eec0c917f",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.HotReloadModule.dll": {
+      "bytes": 13824,
+      "sha256": "1338261669a1c690a7aed079f77dfe801adaa6a03c6c2c22963efff21ceca1ac",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Unity.Burst.dll": {
+      "bytes": 304640,
+      "sha256": "103cbf0318c955f6885e6c2dbbe8070f31ac694172d3e2c7446768728cf86205",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.ServiceModel.Internals.dll": {
+      "bytes": 215040,
+      "sha256": "0124bc4e15cdc22deb1af2c8fe883b2e1e52ca6259402ea0791af4b1f668296f",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Transactions.dll": {
+      "bytes": 35328,
+      "sha256": "43ba682f51eba35f03aa29502f000c69ec1adfb8e536175cd09ad17ec621fe65",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.GridModule.dll": {
+      "bytes": 19968,
+      "sha256": "2c0aa3c6427bfa0dc38a95528be8e122538e8843537a8373f1028da09ae4b773",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TerrainModule.dll": {
+      "bytes": 122880,
+      "sha256": "8b76a7d42497f53536addd4e48148f2d9c2c4be53610020fc18d5a78ec887aad",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.InsightsModule.dll": {
+      "bytes": 3584,
+      "sha256": "f00566d6b7c30e0bad475f23fefc69f4d446ae2a3ca9ff4665bac66ccd72466a",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.VRModule.dll": {
+      "bytes": 20992,
+      "sha256": "88895dbb97d709bf2611e0f4d6c0ede69c74a93fe0a06e145e0a346251330a10",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AdaptivePerformanceModule.dll": {
+      "bytes": 114688,
+      "sha256": "2ad1077c65d948bfb64dad169f5067bc7f49f27445b73c05a49e435da8fe1b0b",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.JSONSerializeModule.dll": {
+      "bytes": 16384,
+      "sha256": "bc3c7ad6db225fc0c682ffebcb14777bcc897c5a0f9311f92515ad06636228bd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.PropertiesModule.dll": {
+      "bytes": 123392,
+      "sha256": "ca2256ccbbbfe5c028d571719c944fe2facbbd34cca0d03fbb0c70fd9841b83c",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Mono.Security.dll": {
+      "bytes": 241152,
+      "sha256": "9e1ee8aae5bd05678188ca27e20a4ec814b7994628b234ce9f61d11ec1689b2c",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Runtime.dll": {
+      "bytes": 12288,
+      "sha256": "fbc8607d8c4312460f5234c1950a74d098ff8cab5abcc1a093e55b2bbed75d30",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Data.dll": {
+      "bytes": 2105344,
+      "sha256": "d7b740da3db30c43c9da2e12627a5eebbd768a25e8380057414023ee55dbd955",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.dll": {
+      "bytes": 2702848,
+      "sha256": "412df491e8177b04463364748bd203ef70151de56f7d8d33edae26dcbc903985",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.SharedInternalsModule.dll": {
+      "bytes": 27136,
+      "sha256": "dc5e70e66b6e21b6066703448a9539448cffccad8469450d81dbcc7570ff0bd0",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ImageConversionModule.dll": {
+      "bytes": 20480,
+      "sha256": "0e8ea5c734779be1c4ff15743bb39238224af0421bfdb19d7f99b4d062aadf1b",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TilemapModule.dll": {
+      "bytes": 48128,
+      "sha256": "74c82d324c55730ef3c0e20569a2f62f87294e72fa055399b4dafe75cc0d9446",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ParticleSystemModule.dll": {
+      "bytes": 161280,
+      "sha256": "cd4d8cc0fbc4aa18b7997aba19c1d4df9745bbc9567913bcb5839f753c2d18dd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.VehiclesModule.dll": {
+      "bytes": 20992,
+      "sha256": "01819cf5d2dcbeedc3b0b0ada99c7648cd42b825262c3c174d1079d6f5113d85",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.MarshallingModule.dll": {
+      "bytes": 73216,
+      "sha256": "e7af62ec2f59d95dde303fe6648df017105738b95cf91b2af17bcbe29f27ab31",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TextCoreFontEngineModule.dll": {
+      "bytes": 71168,
+      "sha256": "ac0ede2413b1f121b6d63d92db5100feeed4b07f15df83bdd0496393ccab1333",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.PhysicsModule.dll": {
+      "bytes": 173056,
+      "sha256": "77cabffa8b84ae11834bc20668282ff66cabd45588e698ca2728715069b1ff83",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.CoreModule.dll": {
+      "bytes": 1972224,
+      "sha256": "e0cec044f81ad06b1444803340f353279b0d8ed256f3fc86022520a00c570bcd",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.PerformanceReportingModule.dll": {
+      "bytes": 14336,
+      "sha256": "7aa8f1860ae58333bbf058dce4c789da6de659a48286c0d21d79b7eb21645ff6",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.SubsystemsModule.dll": {
+      "bytes": 31232,
+      "sha256": "454d3135445f6c0b3cbab4794506b3fcd0f5ebe4e3f97142a2e1345edcce908e",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Numerics.dll": {
+      "bytes": 119296,
+      "sha256": "487e95bdf1283afa133542719de3d34755082dccceb1641efc37e9b23d1a1543",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Xml.dll": {
+      "bytes": 3160064,
+      "sha256": "30526ecd71fd66f90f0976b07450d267cb741946feceed5d94c0875a5f027802",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.WindModule.dll": {
+      "bytes": 15872,
+      "sha256": "d03ca1af102eb1d5bb0cf89316aa862449ffc1cfdf3883adcb826e37f55ec97e",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.ComponentModel.Composition.dll": {
+      "bytes": 257024,
+      "sha256": "df9a2edcf7dc26e76a0b3333c57012fff098429795a549f93ca820b1cd61e0c3",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll": {
+      "bytes": 25088,
+      "sha256": "ccc43cea87d4d1b02a1b39531002838a9d83ae5c9e164903caf131dd2701988d",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ScreenCaptureModule.dll": {
+      "bytes": 15360,
+      "sha256": "4dd4c3607ba5f731f2fed8e30106bc719cb6b76b2337719838dcf0d7178fe65a",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ClusterRendererModule.dll": {
+      "bytes": 15872,
+      "sha256": "d4c585b56821bb7d8f093e97849c3686e73b562f39d93aea97b29998adee71fb",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestModule.dll": {
+      "bytes": 59392,
+      "sha256": "e74ab9b5f1e852423a99ef2b98771bd2da889863a2f3f9963af95292debfb5d2",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll": {
+      "bytes": 17408,
+      "sha256": "4e06bef3505571d6d24bf0a183c86ca795651eb20dc461af5eeec3fed91c2f38",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.RenderAs2DModule.dll": {
+      "bytes": 14848,
+      "sha256": "a4330e5af878f23a1cc4986c43a189c077fa4d8d383c182eb5225bfbe1f2da30",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/GaussianSplatting.dll": {
+      "bytes": 40960,
+      "sha256": "3e32bc8ad3ffbe504fa31e0a5d5f092041c45f712f5eb4489064c2aa0a9ba513",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/Unity.Collections.LowLevel.ILSupport.dll": {
+      "bytes": 5120,
+      "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Drawing.dll": {
+      "bytes": 489984,
+      "sha256": "275820b8fc0ce206aea535d99baf4239a4f931362171865fafd4c2bca0e4598c",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.ClothModule.dll": {
+      "bytes": 25600,
+      "sha256": "49928734f4b1b301780a21d82251b15f0c2a5fe0d3e854bfcdd2f79f25d41cf8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AndroidJNIModule.dll": {
+      "bytes": 111104,
+      "sha256": "0a7426df83462879bfdb0ec2d69de6fa68b932e1ff0b35f0d2c27fd09723bcfe",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Security.dll": {
+      "bytes": 314880,
+      "sha256": "9219198d99d65a6c1521993b19f5d95c0cb92cfbef86906ce87ca5f02ec2e5fe",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.AIModule.dll": {
+      "bytes": 66560,
+      "sha256": "a92954b85c4bceb4df169f96e8484c60e6dbcc2942e355e822694b833de826b6",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll": {
+      "bytes": 3584,
+      "sha256": "5c281bf028b1b2af4999f3e95c4d0b0c3954ba70209624c3d26d56157f3b53b8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.TLSModule.dll": {
+      "bytes": 21504,
+      "sha256": "3ead77d57a5fd1f79c7b7f1ffd11b9c83fb9d8cf9aeb97f5ee374e1d9fd72493",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.HierarchyModule.dll": {
+      "bytes": 91648,
+      "sha256": "f0f3a5e9adffb3d4de080816d09f46d7a3e755f183d4b149e6c0e9dfdfec5405",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.IMGUIModule.dll": {
+      "bytes": 203776,
+      "sha256": "df77679e4277aef06950bb0d34711af87e7499fc84b8c54524a8d3aced63acab",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/System.Core.dll": {
+      "bytes": 1115136,
+      "sha256": "fa54d687939c37632cbfdf58a917359fcf4c8f7fc50b5296066b29f4970e45d5",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.HierarchyCoreModule.dll": {
+      "bytes": 98816,
+      "sha256": "8273735573f4f33d44d0ef5a5fdcb623a0f76778f99a645022aaddf27c42c2b0",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Managed/UnityEngine.VideoModule.dll": {
+      "bytes": 38400,
+      "sha256": "c04727cea9f551eba084333fd9c95265add4b4bb4a715d415ef46de2db49dbb8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/Resources/unity default resources": {
+      "bytes": 1704660,
+      "sha256": "5ee90771e2a99d6a5e6db8f2cdfcfb3a34188ba9808f3e90685d6f3064e67b65",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/StreamingAssets/alley-opening.mp4": {
+      "bytes": 14035270,
+      "sha256": "d93971ee2e923498af7ccd3bdf4bf9c8f3825a4f4e8173af43079717b8c375f8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/Resources/Data/StreamingAssets/MirrorScare.mp4": {
+      "bytes": 1150021,
+      "sha256": "0cce625f53cd1487bc73f56ddfc6f154403999d1cc696dd7a0989285933659c4",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/config": {
+      "bytes": 3815,
+      "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/browscap.ini": {
+      "bytes": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/2.0/web.config": {
+      "bytes": 11635,
+      "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/2.0/machine.config": {
+      "bytes": 29066,
+      "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx": {
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/2.0/settings.map": {
+      "bytes": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.5/web.config": {
+      "bytes": 18811,
+      "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.5/machine.config": {
+      "bytes": 34056,
+      "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx": {
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.5/settings.map": {
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/mconfig/config.xml": {
+      "bytes": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.0/web.config": {
+      "bytes": 18802,
+      "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.0/machine.config": {
+      "bytes": 33598,
+      "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx": {
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.0/settings.map": {
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser": {
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser": {
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "mode": 420
+    },
+    "ALLEY-Lite.app/Contents/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser": {
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "mode": 420
+    }
+  },
+  "ALLEY.app": {
+    "ALLEY.app/Contents/Info.plist": {
+      "bytes": 1508,
+      "sha256": "52ae0f4a2055a736818cd318a4f6ac8fa1e36002d30cd09d90a0beee49a8aa2d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/_CodeSignature/CodeResources": {
+      "bytes": 43235,
+      "sha256": "517c8760aa0ad16fc34c6212118f0291b3e34250637cbf22850bb6c34a1fb430",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MacOS/ALLEY - 01": {
+      "bytes": 116085,
+      "sha256": "94fc9460eb889e6536ad93ee3a6e8f054a48844fc005b8f8beed70b873febe25",
+      "mode": 493
+    },
+    "ALLEY.app/Contents/PlugIns/lib_burst_generated.bundle": {
+      "bytes": 167712,
+      "sha256": "ce35fc7e494e97a2df48ba4294ae9496b0bbc988afd87ee742969adf700b53e6",
+      "mode": 493
+    },
+    "ALLEY.app/Contents/Resources/DefaultPreferences.plist": {
+      "bytes": 255,
+      "sha256": "ded1c9b6f74702f812abb4d80bc08528fd8426e17808a04cde015b4d34b498f3",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/PrivacyInfo.xcprivacy": {
+      "bytes": 81,
+      "sha256": "0a513a93916b158eaa3af7311e84eac43604ac52a6530afb33184a77805c0970",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Frameworks/libMonoPosixHelper.dylib": {
+      "bytes": 567024,
+      "sha256": "dd0ce4ec5e8b481892d4ecd1ec57c1a89303283bc4c434f686223de258bd5405",
+      "mode": 493
+    },
+    "ALLEY.app/Contents/Frameworks/libmono-native.dylib": {
+      "bytes": 1665808,
+      "sha256": "5bccdc027bf3ac1e3f2f05b5000ea2a4c72ee02412ae75707fca3e6f23d6013f",
+      "mode": 493
+    },
+    "ALLEY.app/Contents/Frameworks/UnityPlayer.dylib": {
+      "bytes": 64785408,
+      "sha256": "f54f57b197c3e52e92e00f7e789c31ff05a55f2e4394a5386c3297d0daa70b56",
+      "mode": 493
+    },
+    "ALLEY.app/Contents/Frameworks/libmonobdwgc-2.0.dylib": {
+      "bytes": 7018816,
+      "sha256": "a35e5a1c3cfa5751c93daeb6500521d0624c16fd95e258d11e480d0797eeb818",
+      "mode": 493
+    },
+    "ALLEY.app/Contents/Resources/MainMenu.nib/keyedobjects.nib": {
+      "bytes": 4792,
+      "sha256": "1fae5b7c6ee9b17a767b1636867a41b3e44eaf8f654b1c5e2cafa3261463104d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/MainMenu.nib/designable.nib": {
+      "bytes": 5071,
+      "sha256": "57188221ba9dc889be4c9e03f0c867bce820726491e32a2fa4928681f006f308",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/globalgamemanagers": {
+      "bytes": 35860,
+      "sha256": "3988a44b29839ec245d8fe49e14d92c96094108b134325d69b35df2e27e16a83",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/app.info": {
+      "bytes": 16,
+      "sha256": "605f59b9bd7ccb43ab8fd1a6b2790954ca60320992e6a6b97096a82d743449ff",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/boot.config": {
+      "bytes": 134,
+      "sha256": "011e780ecd2c6ed39b6ba1aaac93b8b838d3275064ae2c37bf8eebae2aef1d95",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/RuntimeInitializeOnLoads.json": {
+      "bytes": 493,
+      "sha256": "1908dd905af8e2186485a7f92c47465448146cd13721ff5129b07d1344a41cbc",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/resources.assets": {
+      "bytes": 1880,
+      "sha256": "156af0843f31e2ea21703b269a378d115953dddb2f7c9c8edd52d42bf001302a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/ScriptingAssemblies.json": {
+      "bytes": 3276,
+      "sha256": "9120b3209301c1df32fd38d284ecbde9ace1e7c59bd8f16a51fe7dab8550bf91",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/sharedassets0.assets.resS": {
+      "bytes": 5574407424,
+      "sha256": "57189f9ed10a5899c59e672b9c5443e06d199c9387d9456450a5f688b197a7e9",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/sharedassets0.assets": {
+      "bytes": 1563060120,
+      "sha256": "1d2949c5171aaf272b6b9a40996e3201f6685c2f9177c82bdc8c9b3a0a6fdfe6",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/level0": {
+      "bytes": 140892,
+      "sha256": "5ae37246451b6d56e9a5bb51acba67e0c05c5b1ca9c384011bb5e23244b7cf98",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/globalgamemanagers.assets": {
+      "bytes": 27440,
+      "sha256": "16d3d2b2b45103b124985756081f64f2ffd52d3fdd02fc43ae64fee38d8f9c6d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TerrainPhysicsModule.dll": {
+      "bytes": 14848,
+      "sha256": "af482637c259a39fa4f12cdeab9de8496b7ec56067ebf85f17a264ceb6707917",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Xml.Linq.dll": {
+      "bytes": 136704,
+      "sha256": "fb5890a3eb9af9f47c1f82c4ffed999db009b0190e5d6cd901196c6c85dd5dc8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.MultiplayerModule.dll": {
+      "bytes": 7168,
+      "sha256": "da77ac279de95755d098dc14b1da2974b61be6d6d7b190d30322e6c873c3988f",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.SpriteMaskModule.dll": {
+      "bytes": 17920,
+      "sha256": "ecdf98e313bf07da2867119cba6b26dccd70afe63fad57689eff64f49dcc6959",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Unity.Collections.dll": {
+      "bytes": 452096,
+      "sha256": "6f61c9e883dcd9d853eb3a615b28bf144106b1fc1b3ef0bc92bc7d7b8b0baade",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.CrashReportingModule.dll": {
+      "bytes": 15872,
+      "sha256": "0d069b77ba8f848dcf79f91bb6349e10ba86a22959db012b386c528f09853435",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.IO.Compression.FileSystem.dll": {
+      "bytes": 18432,
+      "sha256": "dd1e9c18db03b74c1aef2803a448007224d71af0b01c0eaefd8a76c57641ba18",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityAnalyticsModule.dll": {
+      "bytes": 50176,
+      "sha256": "b3b80eb3e9236cb7475e94b9131eca22f3b112e8006bba86452d0ceaeb632cc2",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UmbraModule.dll": {
+      "bytes": 13824,
+      "sha256": "f9109af88f4c9050fecc360226d497d87268f46092150fd458549ed8bb2c861e",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll": {
+      "bytes": 13824,
+      "sha256": "d67eb7c0405d6be502cbf4ebd5e192a3a841f586d7f5f5a25080d9d5499d3dc5",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/netstandard.dll": {
+      "bytes": 90624,
+      "sha256": "bf0b7eac9010b75413e4ec1a07a3453bc6a68eeb8e916fbed7c1f2777841f7c7",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.VirtualTexturingModule.dll": {
+      "bytes": 32256,
+      "sha256": "05f3c32452f3b9af6a9c7b4f65b73c35eae21f53b0339e83acb9fbef04c820ec",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll": {
+      "bytes": 25600,
+      "sha256": "488fceb4e89516138a07af7293b75f81dccc2094bad1149ba4562bb358b81fd5",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ARModule.dll": {
+      "bytes": 14848,
+      "sha256": "113cb6913127e89f0146ecf1d412e0c66fb360c5d1465d7e856c5005d22f5ecd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AccessibilityModule.dll": {
+      "bytes": 40448,
+      "sha256": "9d71c2ca1ec1dab7fafaae26b9a50a259d73c44e0fcb1a7ea1625a50abbf9471",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Configuration.dll": {
+      "bytes": 124928,
+      "sha256": "5b1f4640b3811f5738d4c146418f0cfb699758a7e54c4392a53538b05f0471f9",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.IdentifiersModule.dll": {
+      "bytes": 6144,
+      "sha256": "9ef8b64e048d821f57bad584037f6d94b5516bc4f5a5a3094ecb4062c2532323",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.GIModule.dll": {
+      "bytes": 13824,
+      "sha256": "b95a22c3d8f8dd6668fbf2e80789f69081f737731938b0cec2c4c2eb30344c07",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.SpriteShapeModule.dll": {
+      "bytes": 22016,
+      "sha256": "22296e970c2464ae38c51c7bf4c733af5ccb3e3ee7d7c1e8fca3beedb1d357c4",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TextRenderingModule.dll": {
+      "bytes": 28672,
+      "sha256": "a824f66ba7389b571fbf8f62582668b66549355c5c8bae97ed2e46784e97c7f8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Net.Http.dll": {
+      "bytes": 281600,
+      "sha256": "cb4ba464bdf95ccb0400b4785cd9eca9a7fd12d465a2b2ca7353c88cc6072db0",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Assembly-CSharp.dll": {
+      "bytes": 50688,
+      "sha256": "940d603f50fba89a0ed3e6b4515269c5e917e9c658d26ef6b71e0bc0aaa3f373",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.DSPGraphModule.dll": {
+      "bytes": 20992,
+      "sha256": "7adc6a0e7271b52dd3e0a6cf290480913aaf12608b23e5c48800e9bc680a01d9",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.LocalizationModule.dll": {
+      "bytes": 16384,
+      "sha256": "f0b3ffea344b3a36cbdba7ad958665b66be777e4f08dcea77f1ac2d474338b0d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll": {
+      "bytes": 16896,
+      "sha256": "fa4108373bd7a530322ddd4532bf3c0627a02521f4fcdbc96d99e869542967c1",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AssetBundleModule.dll": {
+      "bytes": 31232,
+      "sha256": "f964783f4f6e0775b7dc2048dad3bcb5efe4903d329e976f9ed64de1dab817dd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Unity.Burst.Unsafe.dll": {
+      "bytes": 5632,
+      "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Runtime.Serialization.dll": {
+      "bytes": 934400,
+      "sha256": "f353a75a03a536404799ba0f7475927ec5609fa8aa13fd65b72397663233466c",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.IO.Compression.dll": {
+      "bytes": 114688,
+      "sha256": "958ca1fb588831aa358a5c16595f16d1df1d7fa5479090256121e30de1f3d5f6",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Data.DataSetExtensions.dll": {
+      "bytes": 29696,
+      "sha256": "950c992936c7a8a38dee6f26df74ffef9558c15a548c2b4b8c5c65fd78e98dae",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AnimationModule.dll": {
+      "bytes": 214528,
+      "sha256": "034eeceb2406da66ca68147f7ab814741e20bf4179ee10ce814c11f6df3beba1",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AudioModule.dll": {
+      "bytes": 132096,
+      "sha256": "aff8db6d692aefe8b4307a51e8736ba55601d560b7e849d3e98ca1cb5e41da81",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.XRModule.dll": {
+      "bytes": 77824,
+      "sha256": "a0ffcc93b793f69a1e4d42b80dab9eaba22670300cef74cfd61de4a9cb6477c1",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ClusterInputModule.dll": {
+      "bytes": 17408,
+      "sha256": "92be5e7a2dd608dd59fad2e9929066500fe8e212fb95d6407ab1654064287167",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.VFXModule.dll": {
+      "bytes": 67584,
+      "sha256": "4cc2cac633dfdf483edf24dc00694886b2d2909f1fac54754747ecfc32955e97",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.InputLegacyModule.dll": {
+      "bytes": 34816,
+      "sha256": "c621dabefb2b022f256b78066769372f891e15494c48020b72e7987e7069f087",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.InputModule.dll": {
+      "bytes": 17408,
+      "sha256": "cc99d6b83e96cbd9610430a2735631f18bcfeef1beca282e7f7dc0bc2e1103d9",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityConsentModule.dll": {
+      "bytes": 5632,
+      "sha256": "cc024fec2d2c1a144c3a4c60942868720d55c6b88020fc0c833ba6ade36f22dd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.DirectorModule.dll": {
+      "bytes": 31232,
+      "sha256": "73505d02f21ad0f930fe529be2d16c4931fe82b9f7d9d2afb5fbb946c0241b38",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/mscorlib.dll": {
+      "bytes": 4625408,
+      "sha256": "f9729f62da790666685cfc30b0a7f231f5150a98e5dc9bd72e66bdbe142593bc",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.InputForUIModule.dll": {
+      "bytes": 47104,
+      "sha256": "ce6a079bff2df111312ea43403109d67aaac45c004c3e41162d90bc708590046",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ContentLoadModule.dll": {
+      "bytes": 22016,
+      "sha256": "576908a3a18682b36149154f47fa4340f678c424d025e48dc1bf1a98a7a4bca4",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.GameCenterModule.dll": {
+      "bytes": 46592,
+      "sha256": "6155865165511fad27c4d9c2d562626c17ede08cedd6bce3bad5d4008cb447e1",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.EnterpriseServices.dll": {
+      "bytes": 44544,
+      "sha256": "5a31d89b8df790868057f6d5bbc80baffbf8406720c2137f72b69f57e0070dd6",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TextCoreTextEngineModule.dll": {
+      "bytes": 323584,
+      "sha256": "02c217926eb001103fdee4b5d1eb36d8a0002bdc67e4193e5fc58e31029cbabc",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.StreamingModule.dll": {
+      "bytes": 15360,
+      "sha256": "9bf33d72156349c18f87083307698c86df25b8476229d6d183ea55db565e2b48",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.Physics2DModule.dll": {
+      "bytes": 576000,
+      "sha256": "efb33d231cbb57c30d07694cae6e20588a8b692904f769e20fa667a0a150b566",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityConnectModule.dll": {
+      "bytes": 16896,
+      "sha256": "6c4646a33de358d0c90c0c1d48169fb57db6c349f266154e9f2685222a867b6a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.dll": {
+      "bytes": 185856,
+      "sha256": "aad1d1e1ff6e329e0dddaddc2c8a0e526455585ca59c104013e8fb4d151d0694",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll": {
+      "bytes": 3584,
+      "sha256": "e9642489739c4225afc7338593dcb04f6af371c5e59f530d4ba7b2a9cab8a50b",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll": {
+      "bytes": 17920,
+      "sha256": "9e74578241f423ee16e533ca7432710559791640640d04e04d630f88805872e4",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll": {
+      "bytes": 13824,
+      "sha256": "ebb0d1b8d9727c64982056fbf06d60ad5a6c2ecc169c8f05f571bd3ab4aff6dd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ShaderRuntimeModule.dll": {
+      "bytes": 14848,
+      "sha256": "44574602b74fb33ca8158c7fdc3b3f1610fa1022e700cde610f5410fdde1d6de",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UIElementsModule.dll": {
+      "bytes": 2441728,
+      "sha256": "ae2da580eeaa58a402b5214f79846b408a46370224fcb95cf558c4504973a517",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Unity.Mathematics.dll": {
+      "bytes": 752640,
+      "sha256": "ee93a74fec8974975097d35165d03067d8f52f88db39e2e6a1aa6fcadcf9e360",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.VectorGraphicsModule.dll": {
+      "bytes": 242176,
+      "sha256": "c0fe9f7e525d0a6b6929c185762328e9db5b6232703e774e1993d7872d480193",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UIModule.dll": {
+      "bytes": 38912,
+      "sha256": "a9872219c83c0e1e5a8528e5d59b3993b7228c1d1c4cc26250a7ee570b652ad3",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityCurlModule.dll": {
+      "bytes": 15360,
+      "sha256": "d530978a5355a95c9b71195bede4efad7a006a7dfbf242368ca900b69fb4f9ff",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.SubstanceModule.dll": {
+      "bytes": 18432,
+      "sha256": "64af116eb6112f6871f7ffb5f158417671e1c06efc0c980e1ba5ff8eec0c917f",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.HotReloadModule.dll": {
+      "bytes": 13824,
+      "sha256": "1338261669a1c690a7aed079f77dfe801adaa6a03c6c2c22963efff21ceca1ac",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Unity.Burst.dll": {
+      "bytes": 304640,
+      "sha256": "103cbf0318c955f6885e6c2dbbe8070f31ac694172d3e2c7446768728cf86205",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.ServiceModel.Internals.dll": {
+      "bytes": 215040,
+      "sha256": "0124bc4e15cdc22deb1af2c8fe883b2e1e52ca6259402ea0791af4b1f668296f",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Transactions.dll": {
+      "bytes": 35328,
+      "sha256": "43ba682f51eba35f03aa29502f000c69ec1adfb8e536175cd09ad17ec621fe65",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.GridModule.dll": {
+      "bytes": 19968,
+      "sha256": "2c0aa3c6427bfa0dc38a95528be8e122538e8843537a8373f1028da09ae4b773",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TerrainModule.dll": {
+      "bytes": 122880,
+      "sha256": "8b76a7d42497f53536addd4e48148f2d9c2c4be53610020fc18d5a78ec887aad",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.InsightsModule.dll": {
+      "bytes": 3584,
+      "sha256": "f00566d6b7c30e0bad475f23fefc69f4d446ae2a3ca9ff4665bac66ccd72466a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.VRModule.dll": {
+      "bytes": 20992,
+      "sha256": "88895dbb97d709bf2611e0f4d6c0ede69c74a93fe0a06e145e0a346251330a10",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AdaptivePerformanceModule.dll": {
+      "bytes": 114688,
+      "sha256": "2ad1077c65d948bfb64dad169f5067bc7f49f27445b73c05a49e435da8fe1b0b",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.JSONSerializeModule.dll": {
+      "bytes": 16384,
+      "sha256": "bc3c7ad6db225fc0c682ffebcb14777bcc897c5a0f9311f92515ad06636228bd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.PropertiesModule.dll": {
+      "bytes": 123392,
+      "sha256": "ca2256ccbbbfe5c028d571719c944fe2facbbd34cca0d03fbb0c70fd9841b83c",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Mono.Security.dll": {
+      "bytes": 241152,
+      "sha256": "9e1ee8aae5bd05678188ca27e20a4ec814b7994628b234ce9f61d11ec1689b2c",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Runtime.dll": {
+      "bytes": 12288,
+      "sha256": "fbc8607d8c4312460f5234c1950a74d098ff8cab5abcc1a093e55b2bbed75d30",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Data.dll": {
+      "bytes": 2105344,
+      "sha256": "d7b740da3db30c43c9da2e12627a5eebbd768a25e8380057414023ee55dbd955",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.dll": {
+      "bytes": 2702848,
+      "sha256": "412df491e8177b04463364748bd203ef70151de56f7d8d33edae26dcbc903985",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.SharedInternalsModule.dll": {
+      "bytes": 27136,
+      "sha256": "dc5e70e66b6e21b6066703448a9539448cffccad8469450d81dbcc7570ff0bd0",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ImageConversionModule.dll": {
+      "bytes": 20480,
+      "sha256": "0e8ea5c734779be1c4ff15743bb39238224af0421bfdb19d7f99b4d062aadf1b",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TilemapModule.dll": {
+      "bytes": 48128,
+      "sha256": "74c82d324c55730ef3c0e20569a2f62f87294e72fa055399b4dafe75cc0d9446",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ParticleSystemModule.dll": {
+      "bytes": 161280,
+      "sha256": "cd4d8cc0fbc4aa18b7997aba19c1d4df9745bbc9567913bcb5839f753c2d18dd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.VehiclesModule.dll": {
+      "bytes": 20992,
+      "sha256": "01819cf5d2dcbeedc3b0b0ada99c7648cd42b825262c3c174d1079d6f5113d85",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.MarshallingModule.dll": {
+      "bytes": 73216,
+      "sha256": "e7af62ec2f59d95dde303fe6648df017105738b95cf91b2af17bcbe29f27ab31",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TextCoreFontEngineModule.dll": {
+      "bytes": 71168,
+      "sha256": "ac0ede2413b1f121b6d63d92db5100feeed4b07f15df83bdd0496393ccab1333",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.PhysicsModule.dll": {
+      "bytes": 173056,
+      "sha256": "77cabffa8b84ae11834bc20668282ff66cabd45588e698ca2728715069b1ff83",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.CoreModule.dll": {
+      "bytes": 1972224,
+      "sha256": "e0cec044f81ad06b1444803340f353279b0d8ed256f3fc86022520a00c570bcd",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.PerformanceReportingModule.dll": {
+      "bytes": 14336,
+      "sha256": "7aa8f1860ae58333bbf058dce4c789da6de659a48286c0d21d79b7eb21645ff6",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.SubsystemsModule.dll": {
+      "bytes": 31232,
+      "sha256": "454d3135445f6c0b3cbab4794506b3fcd0f5ebe4e3f97142a2e1345edcce908e",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Numerics.dll": {
+      "bytes": 119296,
+      "sha256": "487e95bdf1283afa133542719de3d34755082dccceb1641efc37e9b23d1a1543",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Xml.dll": {
+      "bytes": 3160064,
+      "sha256": "30526ecd71fd66f90f0976b07450d267cb741946feceed5d94c0875a5f027802",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.WindModule.dll": {
+      "bytes": 15872,
+      "sha256": "d03ca1af102eb1d5bb0cf89316aa862449ffc1cfdf3883adcb826e37f55ec97e",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.ComponentModel.Composition.dll": {
+      "bytes": 257024,
+      "sha256": "df9a2edcf7dc26e76a0b3333c57012fff098429795a549f93ca820b1cd61e0c3",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll": {
+      "bytes": 25088,
+      "sha256": "ccc43cea87d4d1b02a1b39531002838a9d83ae5c9e164903caf131dd2701988d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ScreenCaptureModule.dll": {
+      "bytes": 15360,
+      "sha256": "4dd4c3607ba5f731f2fed8e30106bc719cb6b76b2337719838dcf0d7178fe65a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ClusterRendererModule.dll": {
+      "bytes": 15872,
+      "sha256": "d4c585b56821bb7d8f093e97849c3686e73b562f39d93aea97b29998adee71fb",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestModule.dll": {
+      "bytes": 59392,
+      "sha256": "e74ab9b5f1e852423a99ef2b98771bd2da889863a2f3f9963af95292debfb5d2",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll": {
+      "bytes": 17408,
+      "sha256": "4e06bef3505571d6d24bf0a183c86ca795651eb20dc461af5eeec3fed91c2f38",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.RenderAs2DModule.dll": {
+      "bytes": 14848,
+      "sha256": "a4330e5af878f23a1cc4986c43a189c077fa4d8d383c182eb5225bfbe1f2da30",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/GaussianSplatting.dll": {
+      "bytes": 40960,
+      "sha256": "3e32bc8ad3ffbe504fa31e0a5d5f092041c45f712f5eb4489064c2aa0a9ba513",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/Unity.Collections.LowLevel.ILSupport.dll": {
+      "bytes": 5120,
+      "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Drawing.dll": {
+      "bytes": 489984,
+      "sha256": "275820b8fc0ce206aea535d99baf4239a4f931362171865fafd4c2bca0e4598c",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.ClothModule.dll": {
+      "bytes": 25600,
+      "sha256": "49928734f4b1b301780a21d82251b15f0c2a5fe0d3e854bfcdd2f79f25d41cf8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AndroidJNIModule.dll": {
+      "bytes": 111104,
+      "sha256": "0a7426df83462879bfdb0ec2d69de6fa68b932e1ff0b35f0d2c27fd09723bcfe",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Security.dll": {
+      "bytes": 314880,
+      "sha256": "9219198d99d65a6c1521993b19f5d95c0cb92cfbef86906ce87ca5f02ec2e5fe",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.AIModule.dll": {
+      "bytes": 66560,
+      "sha256": "a92954b85c4bceb4df169f96e8484c60e6dbcc2942e355e822694b833de826b6",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll": {
+      "bytes": 3584,
+      "sha256": "5c281bf028b1b2af4999f3e95c4d0b0c3954ba70209624c3d26d56157f3b53b8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.TLSModule.dll": {
+      "bytes": 21504,
+      "sha256": "3ead77d57a5fd1f79c7b7f1ffd11b9c83fb9d8cf9aeb97f5ee374e1d9fd72493",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.HierarchyModule.dll": {
+      "bytes": 91648,
+      "sha256": "f0f3a5e9adffb3d4de080816d09f46d7a3e755f183d4b149e6c0e9dfdfec5405",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.IMGUIModule.dll": {
+      "bytes": 203776,
+      "sha256": "df77679e4277aef06950bb0d34711af87e7499fc84b8c54524a8d3aced63acab",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/System.Core.dll": {
+      "bytes": 1115136,
+      "sha256": "fa54d687939c37632cbfdf58a917359fcf4c8f7fc50b5296066b29f4970e45d5",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.HierarchyCoreModule.dll": {
+      "bytes": 98816,
+      "sha256": "8273735573f4f33d44d0ef5a5fdcb623a0f76778f99a645022aaddf27c42c2b0",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Managed/UnityEngine.VideoModule.dll": {
+      "bytes": 38400,
+      "sha256": "c04727cea9f551eba084333fd9c95265add4b4bb4a715d415ef46de2db49dbb8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Resources/unity default resources": {
+      "bytes": 1704660,
+      "sha256": "5ee90771e2a99d6a5e6db8f2cdfcfb3a34188ba9808f3e90685d6f3064e67b65",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/Resources/unity_builtin_extra": {
+      "bytes": 463616,
+      "sha256": "e4dd9b718c4506271b2a7a4246937346f5f1bb156b1e18907a6a248379dc75aa",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/StreamingAssets/alley-opening.mp4": {
+      "bytes": 14035270,
+      "sha256": "d93971ee2e923498af7ccd3bdf4bf9c8f3825a4f4e8173af43079717b8c375f8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/Resources/Data/StreamingAssets/MirrorScare.mp4": {
+      "bytes": 1150021,
+      "sha256": "0cce625f53cd1487bc73f56ddfc6f154403999d1cc696dd7a0989285933659c4",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/config": {
+      "bytes": 3815,
+      "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/browscap.ini": {
+      "bytes": 311984,
+      "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/2.0/web.config": {
+      "bytes": 11635,
+      "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/2.0/machine.config": {
+      "bytes": 29066,
+      "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx": {
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/2.0/settings.map": {
+      "bytes": 2622,
+      "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.5/web.config": {
+      "bytes": 18811,
+      "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.5/machine.config": {
+      "bytes": 34056,
+      "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx": {
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.5/settings.map": {
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/mconfig/config.xml": {
+      "bytes": 25817,
+      "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.0/web.config": {
+      "bytes": 18802,
+      "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.0/machine.config": {
+      "bytes": 33598,
+      "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx": {
+      "bytes": 60575,
+      "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.0/settings.map": {
+      "bytes": 2622,
+      "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser": {
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser": {
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "mode": 420
+    },
+    "ALLEY.app/Contents/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser": {
+      "bytes": 1605,
+      "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+      "mode": 420
+    }
+  }
+}

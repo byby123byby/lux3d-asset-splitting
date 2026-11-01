@@ -1,0 +1,277 @@
+{
+  "format": 1,
+  "platform": "macOS 12+ (Intel x86_64 / Apple Silicon arm64)",
+  "unity": "6000.3.21f1",
+  "archives": [
+    {
+      "key": "lite",
+      "file": "ALLEY-Lite-macOS.tar.gz",
+      "bytes": 243302400,
+      "sha256": "b65c0dee9a196cb0284a8f82308766f9d433d2c87fe22dd0d358fd09ff7925be",
+      "app": "ALLEY-Lite.app",
+      "original_file_count": 147,
+      "parts": [
+        {
+          "file": "ALLEY-Lite-macOS.tar.gz.part-000",
+          "bytes": 67108864,
+          "sha256": "cff94f92a48ffa8b42eded4dfd26e6b550ea1fe63e3f7b375e2040adb9dae150"
+        },
+        {
+          "file": "ALLEY-Lite-macOS.tar.gz.part-001",
+          "bytes": 67108864,
+          "sha256": "82a617eb9b8d526a2870de711adbe5562df249f0cd1b54be221909fd4cae03ba"
+        },
+        {
+          "file": "ALLEY-Lite-macOS.tar.gz.part-002",
+          "bytes": 67108864,
+          "sha256": "256bfe2fcddef68d086a69173fc381893919d7f171b1951f69dfa8d7f6a68391"
+        },
+        {
+          "file": "ALLEY-Lite-macOS.tar.gz.part-003",
+          "bytes": 41975808,
+          "sha256": "6800211ce4e95a00cd77c51fead56f706bbe1cd8b6c4d95df1acee423ab285f5"
+        }
+      ]
+    },
+    {
+      "key": "full",
+      "file": "ALLEY-macOS.tar.gz",
+      "bytes": 3079567360,
+      "sha256": "c43cef38565bd41e6c5ebc03240396c3335b334ce45afa8f717cf13db9abf294",
+      "app": "ALLEY.app",
+      "original_file_count": 153,
+      "parts": [
+        {
+          "file": "ALLEY-macOS.tar.gz.part-000",
+          "bytes": 67108864,
+          "sha256": "581b5991754b7c6bbb5a6713b856a29bd074d9abd89786be402ac2154c6f10ec"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-001",
+          "bytes": 67108864,
+          "sha256": "33781be04cac8e880c865bb62a234dc59718c44216a3fef0ff113a9c1cd48ca9"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-002",
+          "bytes": 67108864,
+          "sha256": "771faef2f5b3e7dd30e0c800e03ef8a74652ff5d0115a5b5a125b26ef5e39146"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-003",
+          "bytes": 67108864,
+          "sha256": "620c1fa43972b12d264b2494f30f2b40688e879d8f97b0bffd905d72bbe1c18e"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-004",
+          "bytes": 67108864,
+          "sha256": "91d48e683cd11ae4be405d34795dd9e81c23adef60920a8e18479c420109c8eb"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-005",
+          "bytes": 67108864,
+          "sha256": "d18d52db885c31edfece7d64f351d814b6533d6d90daa564f94fc87d1134a7fa"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-006",
+          "bytes": 67108864,
+          "sha256": "9c1397c46835be015e607b5fc812372f3198d4f87de7c4896cf802337010f92c"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-007",
+          "bytes": 67108864,
+          "sha256": "e144772f84393f67a793078f871944b7299ce51c69e156e4f39d7d2a9008e6cc"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-008",
+          "bytes": 67108864,
+          "sha256": "b8e709b28927bad5118c7284eca90884d0808d0fb63b47adefcdd342aeeda064"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-009",
+          "bytes": 67108864,
+          "sha256": "22ff564ffc0c71e1256e1e1521759eac8542f3aa1e358e70091e28272e011d32"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-010",
+          "bytes": 67108864,
+          "sha256": "345641763e3581f05c64b04c6212e5d315568ba5daaa83edcfc3b32b4a6f721f"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-011",
+          "bytes": 67108864,
+          "sha256": "357643c6bee53b91b2c857ef3f635973ce70753c0b8e62522af5eed0821bb1c6"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-012",
+          "bytes": 67108864,
+          "sha256": "225cdf1495b349467b2b286a394c43fd450ff1380368808acfe256f199cd7c6a"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-013",
+          "bytes": 67108864,
+          "sha256": "704003498d622f00197c3c121d65c93c93c3eacf2b94a5006e2cf3236e5ee800"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-014",
+          "bytes": 67108864,
+          "sha256": "215a830d97204e27cbf4d2f4caffb07fd40bac2a539ac0a11a2c95ec04adb37d"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-015",
+          "bytes": 67108864,
+          "sha256": "fdd73fc8d8efd35098da23624b5f1830bc426cfac573cf94f045deaf21f96e05"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-016",
+          "bytes": 67108864,
+          "sha256": "a7473daf2102b78844ed227b8fd9f4e13c951625d8854c2d648d99a3ff1b50c7"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-017",
+          "bytes": 67108864,
+          "sha256": "1a77d2bb2edab838428657e0fff047183a1a83b152c9a92e916033d70801571d"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-018",
+          "bytes": 67108864,
+          "sha256": "b22cf690726bf1596207bb96fc0c326078373cd49dcefae4445ad56fb8b981a8"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-019",
+          "bytes": 67108864,
+          "sha256": "3e71813b91db9e2e56391c4cd7b91efb71eefbca1567bb6e54773d565c1df4aa"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-020",
+          "bytes": 67108864,
+          "sha256": "1697b03cbca7e07a92eb0939371da5d2d8b23435c93b649d483beab25df3f1d7"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-021",
+          "bytes": 67108864,
+          "sha256": "0cb1570f79d7e50e143cc2da5e02afc08a36b4e3aedf0d2b77206551344c40a2"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-022",
+          "bytes": 67108864,
+          "sha256": "d62d0b78234f7eb0150ff093e1cd90f1b99868db9c86014c55676ace19fce439"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-023",
+          "bytes": 67108864,
+          "sha256": "3aae67cdf34ab039a4181933803d53f4b7b3ccd22f0012812b3733895cb54e94"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-024",
+          "bytes": 67108864,
+          "sha256": "16b21b170c89855af25cd0723f3492cf7748f4d690b11e26ac549ac435f47ba2"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-025",
+          "bytes": 67108864,
+          "sha256": "7d1f488425ecda55b8486527a42b964091919a2bca11b7d18e68aae30a88b18c"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-026",
+          "bytes": 67108864,
+          "sha256": "248ed9b15d909e230c9ce4ccd7d94248b0b732a01885756264e380664692ef26"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-027",
+          "bytes": 67108864,
+          "sha256": "0954bb6df3c64be538d4d961d6354e93b582f1bcef53c2d12ce610f5fb138200"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-028",
+          "bytes": 67108864,
+          "sha256": "927aad4ff9b297ba69f987d779c565721d764e7db4c3a46a4bc251922413cae8"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-029",
+          "bytes": 67108864,
+          "sha256": "aee6e2be97649f7fdc9336852be6b8d2830068fa1ba30e1616565a911d11e65d"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-030",
+          "bytes": 67108864,
+          "sha256": "526ef2a42a75475695cabecb7fc35448d05cf0f13ae66cb7783df6c11c3d439a"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-031",
+          "bytes": 67108864,
+          "sha256": "3c44378108a6aaef11363484ebc4146bb7adc728133783855537aa7c2ad3b3a0"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-032",
+          "bytes": 67108864,
+          "sha256": "512a83e7fc4c03cf754618efaf1432fab290c40d2c9442efebc9f25730c52c3f"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-033",
+          "bytes": 67108864,
+          "sha256": "3970c71964637df306e7bb2b299f82397390239dd9517a03dcf064ad82776c84"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-034",
+          "bytes": 67108864,
+          "sha256": "681a2ee0af719364522c4477130197333d9619ad7eea44f1daef75bcb9d6f7f8"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-035",
+          "bytes": 67108864,
+          "sha256": "799167d75520444644939fa3cac05100f65735a46c6174045318520988adca01"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-036",
+          "bytes": 67108864,
+          "sha256": "4973d7609c8e6f72a2d52775814f667586358f834718a7e0cf484cbd458dd87f"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-037",
+          "bytes": 67108864,
+          "sha256": "cf543fc1733645fc3eb6d685789d35129c59848ca12e550ca1580ae2f713f155"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-038",
+          "bytes": 67108864,
+          "sha256": "150289dad492cea4febab981b471fe2511352d3d9e6b497e7a34d61c02d31210"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-039",
+          "bytes": 67108864,
+          "sha256": "aec0a6e179b93af6bfba2b368541c8be180baf4a8a7987bb1fc7677d49a5720b"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-040",
+          "bytes": 67108864,
+          "sha256": "99569fdd0ed47e7783654eb3535d41f977333f30407d70846f144bbde1735bf1"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-041",
+          "bytes": 67108864,
+          "sha256": "853a32ee22898ce46ea73a270f586449b37c932edb38ea7f3d9b627b9c50511b"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-042",
+          "bytes": 67108864,
+          "sha256": "28a58e42556700207ac246b6a8a3252fcc8abe0f47a5c14cb4354899f172c988"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-043",
+          "bytes": 67108864,
+          "sha256": "ed1880c8487332da0c118530055a1aa9c85a2edda77fd9c17c59e6c5ef8eafdf"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-044",
+          "bytes": 67108864,
+          "sha256": "3c659d669a7a2a0add32ae38353238f18c7e3dcdeaaebb279582359d1139ac6c"
+        },
+        {
+          "file": "ALLEY-macOS.tar.gz.part-045",
+          "bytes": 59668480,
+          "sha256": "6197b3371ba1e21cd74ad09f13291c16a90529561a2265115b164f706515d660"
+        }
+      ]
+    }
+  ]
+}

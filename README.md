@@ -56,3 +56,7 @@ GLB 和 ZIP 统一存放在 **GitHub Releases**，主分支只保留参考图、
 - glTF 2.0，单文件内嵌贴图（2048²），保留 PBR 材质。
 - 单位米，Z 轴向上为 Blender 原生；转 glTF 后为 Y 轴向上。
 - 除「微恐废弃房间」为原始输出外，其余三批均已归一化：原点在底面中心，可直接落地摆放。
+
+## Unity 游戏运行包
+
+ALLEY 的 macOS 完整构建及 301 卧室轻量版见 [运行说明](projects/lux3d-six-rooms/unity-runtime/README.md)，大文件存放于 [Unity Runtime Release](https://github.com/byby123byby/lux3d-asset-splitting/releases/tag/v0.1.0-unity-runtime)。
