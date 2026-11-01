@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b71fae31e6c7d438e8566dc713e666, type: 3}
+  m_Name: LUX-Exterior
+  m_EditorClassIdentifier: GaussianSplatting::GaussianSplatting.Runtime.GaussianSplatAsset
+  m_FormatVersion: 20231020
+  m_SplatCount: 1170527
+  m_BoundsMin: {x: -0.27622557, y: -0.33752704, z: -0.21}
+  m_BoundsMax: {x: 0.27622557, y: 0.33752704, z: 0.21}
+  m_DataHash:
+    serializedVersion: 2
+    Hash: fa53615b6a2f5e5427c37e0efc1a9bcb
+  m_PosFormat: 1
+  m_ScaleFormat: 1
+  m_SHFormat: 2
+  m_ColorFormat: 1
+  m_PosData: {fileID: 4900000, guid: e6b8f82ec38a44fa2a419bfb8d673fe5, type: 3}
+  m_ColorData: {fileID: 4900000, guid: 7850856c7a33e403aae684621591c9b3, type: 3}
+  m_OtherData: {fileID: 4900000, guid: f911dc31b22cb4483bd50f082b20319a, type: 3}
+  m_SHData: {fileID: 4900000, guid: 2b70fff0973ea4311a15cf2cb8e7b031, type: 3}
+  m_ChunkData: {fileID: 4900000, guid: 798ee426669044a44903d35327cf0cea, type: 3}
+  m_Cameras: []

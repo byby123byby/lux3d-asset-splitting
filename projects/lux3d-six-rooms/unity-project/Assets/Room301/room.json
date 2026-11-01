@@ -1,0 +1,15 @@
+{
+  "id": 301,
+  "model": "Bedroom301.fbx",
+  "cameraBlender": [
+    -2.15,
+    1.44,
+    8.7
+  ],
+  "targetBlender": [
+    -2.4,
+    -0.15,
+    7.45
+  ],
+  "fieldOfView": 90
+}

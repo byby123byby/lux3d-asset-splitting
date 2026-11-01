@@ -1,0 +1,130 @@
+{
+  "materials": [
+    {
+      "name": "LUX301_06_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_06_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_06_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_07_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_07_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_07_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_08_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_08_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_08_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_09_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_09_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_09_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_10_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_10_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_10_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_11_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_11_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_11_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_12_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_12_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_12_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_14_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_14_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_14_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX301_15_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Bedroom301/Textures/LUX301_15_Mat_0_base.png",
+      "metal": "Assets/Bedroom301/Textures/LUX301_15_Mat_0_metal.png"
+    }
+  ]
+}

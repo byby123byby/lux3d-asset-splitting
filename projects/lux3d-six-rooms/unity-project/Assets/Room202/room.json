@@ -1,0 +1,15 @@
+{
+  "id": 202,
+  "model": "Room202Washroom.fbx",
+  "cameraBlender": [
+    2.1,
+    1.05,
+    4.25
+  ],
+  "targetBlender": [
+    2.85,
+    2.6,
+    3.85
+  ],
+  "fieldOfView": 85
+}

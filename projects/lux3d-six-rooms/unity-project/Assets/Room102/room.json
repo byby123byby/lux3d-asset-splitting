@@ -1,0 +1,15 @@
+{
+  "id": 102,
+  "model": "room102-furniture.fbx",
+  "cameraBlender": [
+    1.96,
+    1.6,
+    2.18
+  ],
+  "targetBlender": [
+    3.2,
+    1.5,
+    1.65
+  ],
+  "fieldOfView": 85
+}

@@ -1,0 +1,410 @@
+{
+  "materials": [
+    {
+      "name": "LUX201_Stove_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Stove_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Stove_0_metal.png"
+    },
+    {
+      "name": "LUX201_Flue_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Flue_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Flue_0_metal.png"
+    },
+    {
+      "name": "LUX201_DiningTable_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_DiningTable_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_DiningTable_0_metal.png"
+    },
+    {
+      "name": "LUX201_StoolA_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_StoolA_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_StoolA_0_metal.png"
+    },
+    {
+      "name": "LUX201_StoolB_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_StoolB_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_StoolB_0_metal.png"
+    },
+    {
+      "name": "LUX201_Refrigerator_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Refrigerator_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Refrigerator_0_metal.png"
+    },
+    {
+      "name": "LUX201_PreparationCabinet_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PreparationCabinet_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PreparationCabinet_0_metal.png"
+    },
+    {
+      "name": "LUX201_LeftShelf_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_LeftShelf_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_LeftShelf_0_metal.png"
+    },
+    {
+      "name": "LUX201_RightShelf_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_RightShelf_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_RightShelf_0_metal.png"
+    },
+    {
+      "name": "LUX201_Pendant_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Pendant_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Pendant_0_metal.png"
+    },
+    {
+      "name": "LUX201_CuttingBoard_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_CuttingBoard_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_CuttingBoard_0_metal.png"
+    },
+    {
+      "name": "LUX201_SoupPot_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_SoupPot_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_SoupPot_0_metal.png"
+    },
+    {
+      "name": "LUX201_MilkPan_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_MilkPan_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_MilkPan_0_metal.png"
+    },
+    {
+      "name": "LUX201_Spatula_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Spatula_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Spatula_0_metal.png"
+    },
+    {
+      "name": "LUX201_HangingFryingPan_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_HangingFryingPan_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_HangingFryingPan_0_metal.png"
+    },
+    {
+      "name": "LUX201_HangingLadle_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_HangingLadle_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_HangingLadle_0_metal.png"
+    },
+    {
+      "name": "LUX201_CrateLower_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_CrateLower_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_CrateLower_0_metal.png"
+    },
+    {
+      "name": "LUX201_CrateUpper_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_CrateUpper_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_CrateUpper_0_metal.png"
+    },
+    {
+      "name": "LUX201_PlantRight_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PlantRight_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PlantRight_0_metal.png"
+    },
+    {
+      "name": "LUX201_PlantFridge_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PlantFridge_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PlantFridge_0_metal.png"
+    },
+    {
+      "name": "LUX201_PreserveJar1_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PreserveJar1_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PreserveJar1_0_metal.png"
+    },
+    {
+      "name": "LUX201_PreserveJar2_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PreserveJar2_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PreserveJar2_0_metal.png"
+    },
+    {
+      "name": "LUX201_PreserveJar3_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PreserveJar3_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PreserveJar3_0_metal.png"
+    },
+    {
+      "name": "LUX201_PreserveJar4_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_PreserveJar4_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_PreserveJar4_0_metal.png"
+    },
+    {
+      "name": "LUX201_GreenBottle_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_GreenBottle_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_GreenBottle_0_metal.png"
+    },
+    {
+      "name": "LUX201_Bread_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Bread_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Bread_0_metal.png"
+    },
+    {
+      "name": "LUX201_FruitBowl_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_FruitBowl_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_FruitBowl_0_metal.png"
+    },
+    {
+      "name": "LUX201_Mug_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_Mug_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_Mug_0_metal.png"
+    },
+    {
+      "name": "LUX201_RopeCoil_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room201/Textures/LUX201_RopeCoil_0_base.png",
+      "metal": "Assets/Room201/Textures/LUX201_RopeCoil_0_metal.png"
+    }
+  ]
+}

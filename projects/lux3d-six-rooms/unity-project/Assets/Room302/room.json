@@ -1,0 +1,15 @@
+{
+  "id": 302,
+  "model": "Infirmary302.fbx",
+  "cameraBlender": [
+    2.65,
+    0.65,
+    7.45
+  ],
+  "targetBlender": [
+    2.75,
+    2.55,
+    6.9
+  ],
+  "fieldOfView": 85
+}

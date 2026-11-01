@@ -1,0 +1,15 @@
+{
+  "id": 201,
+  "model": "Kitchen201.fbx",
+  "cameraBlender": [
+    -2.0,
+    -1.15,
+    5.2
+  ],
+  "targetBlender": [
+    -2.4,
+    1.35,
+    4.9
+  ],
+  "fieldOfView": 82
+}

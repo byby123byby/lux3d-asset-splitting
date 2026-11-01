@@ -1,0 +1,214 @@
+{
+  "materials": [
+    {
+      "name": "R102_BackWallShelf_Material_0.023",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_BackWallShelf_Material_0.023_base.png",
+      "metal": "Assets/Room102/Textures/R102_BackWallShelf_Material_0.023_metal.png"
+    },
+    {
+      "name": "R102_BrokenJar_Designer_Logic_PBR",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_BrokenJar_Designer_Logic_PBR_base.png",
+      "metal": "Assets/Room102/Textures/R102_BrokenJar_Designer_Logic_PBR_metal.png"
+    },
+    {
+      "name": "R102_CeilingFluorescent_Material_0.017",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_CeilingFluorescent_Material_0.017_base.png",
+      "metal": "Assets/Room102/Textures/R102_CeilingFluorescent_Material_0.017_metal.png"
+    },
+    {
+      "name": "R102_CoinPile_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_CoinPile_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_CoinPile_Material_0_metal.png"
+    },
+    {
+      "name": "R102_GlassRefrigerator_Material_0.019",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_GlassRefrigerator_Material_0.019_base.png",
+      "metal": "Assets/Room102/Textures/R102_GlassRefrigerator_Material_0.019_metal.png"
+    },
+    {
+      "name": "R102_JarLid_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_JarLid_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_JarLid_Material_0_metal.png"
+    },
+    {
+      "name": "R102_MechanicalRegister_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_MechanicalRegister_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_MechanicalRegister_Material_0_metal.png"
+    },
+    {
+      "name": "R102_OldLedger_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_OldLedger_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_OldLedger_Material_0_metal.png"
+    },
+    {
+      "name": "R102_PaperBag_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_PaperBag_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_PaperBag_Material_0_metal.png"
+    },
+    {
+      "name": "R102_ProduceDisplay_Material_0.020",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_ProduceDisplay_Material_0.020_base.png",
+      "metal": "Assets/Room102/Textures/R102_ProduceDisplay_Material_0.020_metal.png"
+    },
+    {
+      "name": "R102_RegisterCounter_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_RegisterCounter_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_RegisterCounter_Material_0_metal.png"
+    },
+    {
+      "name": "R102_RegisterDrawer_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_RegisterDrawer_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_RegisterDrawer_Material_0_metal.png"
+    },
+    {
+      "name": "R102_ServiceBell_Material_0",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_ServiceBell_Material_0_base.png",
+      "metal": "Assets/Room102/Textures/R102_ServiceBell_Material_0_metal.png"
+    },
+    {
+      "name": "R102_ShoppingBasket_Designer_Logic_PBR",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_ShoppingBasket_Designer_Logic_PBR_base.png",
+      "metal": "Assets/Room102/Textures/R102_ShoppingBasket_Designer_Logic_PBR_metal.png"
+    },
+    {
+      "name": "R102_WallControlBox_Material_0.024",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "metallic": 0.0,
+      "roughness": 0.5,
+      "normalScale": 1,
+      "base": "Assets/Room102/Textures/R102_WallControlBox_Material_0.024_base.png",
+      "metal": "Assets/Room102/Textures/R102_WallControlBox_Material_0.024_metal.png"
+    }
+  ]
+}

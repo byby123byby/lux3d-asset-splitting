@@ -1,0 +1,185 @@
+{
+  "materials": [
+    {
+      "name": "LUX301_Dresser_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Dresser_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Dresser_0_metal.png"
+    },
+    {
+      "name": "LUX301_Lantern_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Lantern_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Lantern_0_metal.png"
+    },
+    {
+      "name": "LUX301_Radio_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Radio_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Radio_0_metal.png"
+    },
+    {
+      "name": "LUX301_WorkshopBench_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_WorkshopBench_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_WorkshopBench_0_metal.png"
+    },
+    {
+      "name": "LUX301_BenchVise_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_BenchVise_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_BenchVise_0_metal.png"
+    },
+    {
+      "name": "LUX301_Book_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Book_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Book_0_metal.png"
+    },
+    {
+      "name": "LUX301_Battery_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Battery_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Battery_0_metal.png"
+    },
+    {
+      "name": "LUX301_Crate_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Crate_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Crate_0_metal.png"
+    },
+    {
+      "name": "LUX301_Wheel_0",
+      "color": [
+        0.4,
+        0.4,
+        0.4,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 0.9036020036098448,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Wheel_0_base.png"
+    },
+    {
+      "name": "LUX301_Basin_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Basin_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Basin_0_metal.png"
+    },
+    {
+      "name": "LUX301_Mug_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Mug_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Mug_0_metal.png"
+    },
+    {
+      "name": "LUX301_Stove_0",
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "metallic": 1.0,
+      "roughness": 1.0,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Stove_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Stove_0_metal.png"
+    },
+    {
+      "name": "LUX301_Pendant_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Room301/Textures/LUX301_Pendant_0_base.png",
+      "metal": "Assets/Room301/Textures/LUX301_Pendant_0_metal.png"
+    }
+  ]
+}

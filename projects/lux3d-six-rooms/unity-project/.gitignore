@@ -1,0 +1,26 @@
+# Unity generated and local files
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.user
+.DS_Store
+
+# Original binary assets are restored from the GitHub Release.
+*.png
+*.fbx
+*.bytes
+*.ttf
+*.mp4
+*.fbm
+*.restoring
+*.assembling
+*.tar.gz
+*.part-*

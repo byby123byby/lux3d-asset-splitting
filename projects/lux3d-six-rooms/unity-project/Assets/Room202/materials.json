@@ -1,0 +1,340 @@
+{
+  "materials": [
+    {
+      "name": "LUX202_06_金属水桶_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_06_金属水桶_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_06_金属水桶_0_metal.png"
+    },
+    {
+      "name": "LUX202_07_橡胶雨靴_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_07_橡胶雨靴_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_07_橡胶雨靴_0_metal.png"
+    },
+    {
+      "name": "LUX202_08_毛巾挂杆_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_08_毛巾挂杆_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_08_毛巾挂杆_0_metal.png"
+    },
+    {
+      "name": "LUX202_09_镀锌洗衣盆_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_09_镀锌洗衣盆_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_09_镀锌洗衣盆_0_metal.png"
+    },
+    {
+      "name": "LUX202_10_柳编洗衣篮_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_10_柳编洗衣篮_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_10_柳编洗衣篮_0_metal.png"
+    },
+    {
+      "name": "LUX202_11_木质搓衣板_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_11_木质搓衣板_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_11_木质搓衣板_0_metal.png"
+    },
+    {
+      "name": "LUX202_12_木质防滑地垫_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_12_木质防滑地垫_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_12_木质防滑地垫_0_metal.png"
+    },
+    {
+      "name": "LUX202_13_硬毛清洁刷_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_13_硬毛清洁刷_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_13_硬毛清洁刷_0_metal.png"
+    },
+    {
+      "name": "LUX202_15_晾衣杆_0",
+      "color": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.4000000059604645,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 0.9036020040512085,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room202/Textures/LUX202_15_晾衣杆_0_base.png"
+    },
+    {
+      "name": "LUX202_01_老式电热水器_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_01_老式电热水器_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_01_老式电热水器_0_metal.png"
+    },
+    {
+      "name": "LUX202_14_旧T恤_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room202/Textures/LUX202_14_旧T恤_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_14_旧T恤_0_metal.png"
+    },
+    {
+      "name": "LUX202_shared_搪瓷洗手池_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_shared_搪瓷洗手池_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_shared_搪瓷洗手池_0_metal.png"
+    },
+    {
+      "name": "LUX202_shared_搪瓷洗手池_右_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_shared_搪瓷洗手池_右_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_shared_搪瓷洗手池_右_0_metal.png"
+    },
+    {
+      "name": "LUX202_shared_空木质布草柜_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_shared_空木质布草柜_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_shared_空木质布草柜_0_metal.png"
+    },
+    {
+      "name": "LUX202_shared_米色卷毛巾_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_shared_米色卷毛巾_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_shared_米色卷毛巾_0_metal.png"
+    },
+    {
+      "name": "LUX202_shared_米色折叠毛巾_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_shared_米色折叠毛巾_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_shared_米色折叠毛巾_0_metal.png"
+    },
+    {
+      "name": "LUX202_shared_工业吊灯_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_shared_工业吊灯_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_shared_工业吊灯_0_metal.png"
+    },
+    {
+      "name": "LUX202_02_玻璃皂液瓶_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_02_玻璃皂液瓶_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_02_玻璃皂液瓶_0_metal.png"
+    },
+    {
+      "name": "LUX202_03_牙刷杯_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_03_牙刷杯_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_03_牙刷杯_0_metal.png"
+    },
+    {
+      "name": "LUX202_04_单支牙刷_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_04_单支牙刷_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_04_单支牙刷_0_metal.png"
+    },
+    {
+      "name": "LUX202_05_肥皂块_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room202/Textures/LUX202_05_肥皂块_0_base.png",
+      "metal": "Assets/Room202/Textures/LUX202_05_肥皂块_0_metal.png"
+    }
+  ],
+  "metallicPacking": "R=metallic, A=1-roughness"
+}

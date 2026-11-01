@@ -1,0 +1,372 @@
+{
+  "materials": [
+    {
+      "name": "LUX302_BareBedFrame_0",
+      "color": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.4000000059604645,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 0.9036020040512085,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_BareBedFrame_0_base.png"
+    },
+    {
+      "name": "LUX302_Mattress_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_Mattress_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_Mattress_0_metal.png"
+    },
+    {
+      "name": "LUX302_Pillow_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_Pillow_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_Pillow_0_metal.png"
+    },
+    {
+      "name": "LUX302_FoldedBlanket_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_FoldedBlanket_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_FoldedBlanket_0_metal.png"
+    },
+    {
+      "name": "LUX302_LowSideTable_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_LowSideTable_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_LowSideTable_0_metal.png"
+    },
+    {
+      "name": "LUX302_DeskLamp_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_DeskLamp_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_DeskLamp_0_metal.png"
+    },
+    {
+      "name": "LUX302_Chair_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_Chair_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_Chair_0_metal.png"
+    },
+    {
+      "name": "LUX302_MedicineCabinet_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_MedicineCabinet_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_MedicineCabinet_0_metal.png"
+    },
+    {
+      "name": "LUX302_MedicineDoorOpen_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_MedicineDoorOpen_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_MedicineDoorOpen_0_metal.png"
+    },
+    {
+      "name": "LUX302_WasteBin_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_WasteBin_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_WasteBin_0_metal.png"
+    },
+    {
+      "name": "LUX302_FirstAidBox_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_FirstAidBox_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_FirstAidBox_0_metal.png"
+    },
+    {
+      "name": "LUX302_MirrorFrame_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_MirrorFrame_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_MirrorFrame_0_metal.png"
+    },
+    {
+      "name": "LUX302_BrokenMirror_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_BrokenMirror_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_BrokenMirror_0_metal.png"
+    },
+    {
+      "name": "LUX302_ClothesHanger_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_ClothesHanger_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_ClothesHanger_0_metal.png"
+    },
+    {
+      "name": "LUX302_PatientCoat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_PatientCoat_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_PatientCoat_0_metal.png"
+    },
+    {
+      "name": "LUX302_Crutch_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_Crutch_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_Crutch_0_metal.png"
+    },
+    {
+      "name": "LUX302_Broom_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_Broom_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_Broom_0_metal.png"
+    },
+    {
+      "name": "LUX302_MedicineBottle00_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_MedicineBottle00_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_MedicineBottle00_0_metal.png"
+    },
+    {
+      "name": "LUX302_MedicineBottle01_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_MedicineBottle01_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_MedicineBottle01_0_metal.png"
+    },
+    {
+      "name": "LUX302_MedicineBottle02_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "base": "Assets/Room302/Textures/LUX302_MedicineBottle02_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_MedicineBottle02_0_metal.png"
+    },
+    {
+      "name": "LUX302_EnamelSink_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_EnamelSink_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_EnamelSink_0_metal.png"
+    },
+    {
+      "name": "LUX302_Faucet_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_Faucet_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_Faucet_0_metal.png"
+    },
+    {
+      "name": "LUX302_FaucetCrossHandle_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "base": "Assets/Room302/Textures/LUX302_FaucetCrossHandle_0_base.png",
+      "metal": "Assets/Room302/Textures/LUX302_FaucetCrossHandle_0_metal.png"
+    }
+  ],
+  "metallicPacking": "R=metallic, A=1-roughness"
+}

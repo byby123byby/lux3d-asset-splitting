@@ -4,7 +4,7 @@
 
 ## Unity 运行版
 
-本地 Unity 的 macOS 完整构建与 301 卧室轻量构建已单独归档，下载入口和启动方法见 [unity-runtime/README.md](unity-runtime/README.md)。运行包用于试玩；编辑 Unity 主线仍需要源工程。
+本地 Unity 的 macOS 完整构建与 301 卧室轻量构建已单独归档，下载入口和启动方法见 [unity-runtime/README.md](unity-runtime/README.md)。编辑 Unity 主线请使用 [unity-project/](unity-project/)，按该目录说明还原大素材后在 Unity Hub 中打开。
 
 ## 怎么看
 

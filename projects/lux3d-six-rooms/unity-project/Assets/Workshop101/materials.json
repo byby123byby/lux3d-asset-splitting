@@ -1,0 +1,88 @@
+{
+  "materials": [
+    {
+      "name": "LUX101_02_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Workshop101/Textures/LUX101_02_Mat_0_base.png",
+      "metal": "Assets/Workshop101/Textures/LUX101_02_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX101_03_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Workshop101/Textures/LUX101_03_Mat_0_base.png",
+      "metal": "Assets/Workshop101/Textures/LUX101_03_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX101_04_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Workshop101/Textures/LUX101_04_Mat_0_base.png",
+      "metal": "Assets/Workshop101/Textures/LUX101_04_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX101_05_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Workshop101/Textures/LUX101_05_Mat_0_base.png",
+      "metal": "Assets/Workshop101/Textures/LUX101_05_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX101_06_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Workshop101/Textures/LUX101_06_Mat_0_base.png",
+      "metal": "Assets/Workshop101/Textures/LUX101_06_Mat_0_metal.png"
+    },
+    {
+      "name": "LUX101_08_Mat_0",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "base": "Assets/Workshop101/Textures/LUX101_08_Mat_0_base.png",
+      "metal": "Assets/Workshop101/Textures/LUX101_08_Mat_0_metal.png"
+    }
+  ]
+}
